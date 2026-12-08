@@ -12,14 +12,14 @@ Example swarm.yaml:
     agents:
       security-reviewer:
         description: Reviews code for OWASP vulnerabilities
-        model: opus
+        model: claude-opus-5-5
         tools: [Read, Grep, Glob]
         prompt: |
           You are a security expert. Analyze code for...
 
       tester:
         description: Writes and runs tests
-        model: haiku
+        model: claude-haiku-5-5
         tools: [Read, Write, Edit, Bash]
         prompt: |
           Write comprehensive tests for all modified code...
@@ -39,6 +39,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from .models import PLANNER_MODEL, WORKER_MODEL
+
 try:
     import yaml
 
@@ -53,7 +55,7 @@ class AgentConfig:
 
     name: str
     description: str
-    model: str = "haiku"
+    model: str = WORKER_MODEL
     tools: list[str] = field(
         default_factory=lambda: ["Read", "Write", "Edit", "Bash", "Grep", "Glob"]
     )
@@ -75,7 +77,7 @@ class SwarmConfig:
     name: str = "default"
     max_concurrent: int = 4
     budget_usd: float = 5.0
-    model: str = "opus"  # model for task decomposition
+    model: str = PLANNER_MODEL  # model for task decomposition
     agents: dict[str, AgentConfig] = field(default_factory=dict)
     connections: list[ConnectionConfig] = field(default_factory=list)
 
@@ -104,7 +106,7 @@ class SwarmConfig:
             name=swarm_data.get("name", "default"),
             max_concurrent=swarm_data.get("max_concurrent", 4),
             budget_usd=swarm_data.get("budget_usd", 5.0),
-            model=swarm_data.get("model", "opus"),
+            model=swarm_data.get("model", PLANNER_MODEL),
         )
 
         # Parse agents
@@ -112,7 +114,7 @@ class SwarmConfig:
             config.agents[name] = AgentConfig(
                 name=name,
                 description=agent_data.get("description", f"Agent: {name}"),
-                model=agent_data.get("model", "haiku"),
+                model=agent_data.get("model", WORKER_MODEL),
                 tools=agent_data.get("tools", ["Read", "Write", "Edit", "Bash", "Grep", "Glob"]),
                 prompt=agent_data.get("prompt", ""),
             )
@@ -147,7 +149,7 @@ class SwarmConfig:
         """Get model for an agent type, with fallback."""
         if agent_type in self.agents:
             return self.agents[agent_type].model
-        return "haiku"
+        return WORKER_MODEL
 
 
 def find_config(cwd: str) -> SwarmConfig | None:

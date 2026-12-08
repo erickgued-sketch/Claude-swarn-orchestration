@@ -20,6 +20,7 @@ from claude_agent_sdk.types import (
     ToolUseBlock,
 )
 
+from .models import WORKER_MODEL
 from .session import SessionRecorder
 from .types import (
     AgentStatus,
@@ -167,7 +168,7 @@ class SwarmOrchestrator:
             hooks = self._create_agent_hooks(agent)
 
             options = ClaudeAgentOptions(
-                model="haiku",
+                model=WORKER_MODEL,
                 cwd=self.cwd,
                 permission_mode="acceptEdits",
                 max_turns=20,

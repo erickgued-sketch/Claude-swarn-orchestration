@@ -1,4 +1,4 @@
-"""Opus Quality Gate — Uses Opus 4.6 to review agent outputs before final results.
+"""Opus Quality Gate — Uses Opus 5.5 to review agent outputs before final results.
 
 This is Phase 2.5 in the swarm pipeline: after agents complete their tasks but
 before reporting final results, Opus reviews the combined output for:
@@ -8,7 +8,7 @@ before reporting final results, Opus reviews the combined output for:
 - Whether the original task was fully addressed
 
 This mirrors how senior engineers review junior engineers' work, and
-demonstrates strategic Opus 4.6 usage for the hardest reasoning tasks.
+demonstrates strategic Opus 5.5 usage for the hardest reasoning tasks.
 """
 
 from __future__ import annotations
@@ -19,6 +19,7 @@ from dataclasses import dataclass, field
 from claude_agent_sdk import ClaudeAgentOptions, query
 from claude_agent_sdk.types import AssistantMessage, ResultMessage, TextBlock
 
+from .models import PLANNER_MODEL
 from .types import SwarmResult
 
 QUALITY_GATE_PROMPT = (
@@ -79,14 +80,14 @@ class QualityReport:
 async def run_quality_gate(
     result: SwarmResult,
     cwd: str,
-    model: str = "opus",
+    model: str = PLANNER_MODEL,
 ) -> QualityReport:
-    """Run Opus 4.6 quality gate on completed agent work.
+    """Run Opus 5.5 quality gate on completed agent work.
 
     Args:
         result: The SwarmResult from orchestrator execution
         cwd: Working directory
-        model: Model for review (default: opus)
+        model: Model for review (default: Opus 5.5)
 
     Returns:
         QualityReport with scores, issues, and suggestions

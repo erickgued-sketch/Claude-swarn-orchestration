@@ -6,6 +6,8 @@ from dataclasses import dataclass, field
 from enum import StrEnum
 from typing import Any
 
+from .models import PLANNER_MODEL, WORKER_MODEL
+
 
 class TaskStatus(StrEnum):
     """Status of a swarm task."""
@@ -57,7 +59,7 @@ class SwarmTask:
             "description": self.description,
             "prompt": self.prompt,
             "tools": self.tools or None,
-            "model": "haiku",
+            "model": WORKER_MODEL,
         }
 
 
@@ -92,7 +94,7 @@ class SwarmPlan:
     original_prompt: str
     tasks: list[SwarmTask]
     estimated_total_cost: float = 0.0
-    model_used: str = "opus"
+    model_used: str = PLANNER_MODEL
 
     @property
     def task_count(self) -> int:

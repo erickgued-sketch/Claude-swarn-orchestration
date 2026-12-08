@@ -8,16 +8,17 @@ Multi-agent orchestration for Claude Code built on the Agent SDK.
 src/claude_swarm/
   cli.py          - Click CLI entry point (main group + sessions/replay subcommands)
   types.py        - Core dataclasses: SwarmTask, SwarmPlan, SwarmAgent, FileConflict, SwarmResult
-  decomposer.py   - Opus 4.6-powered task decomposition (prompt -> dependency graph JSON)
+  decomposer.py   - Opus 5.5-powered task decomposition (prompt -> dependency graph JSON)
   orchestrator.py - Parallel agent execution with anyio task groups, file locks, cost tracking
   config.py       - YAML config loading for custom agent types and swarm topologies
   session.py      - Session recording (JSONL events) and replay for post-mortem review
+  models.py       - Pinned model IDs (PLANNER_MODEL, WORKER_MODEL)
   ui.py           - Rich terminal UI with htop-style agent/task dashboard
 ```
 
 ## Key Patterns
 
-- **Opus for planning, Haiku for workers** — Decomposer uses Opus, worker agents use Haiku
+- **Opus for planning, Haiku for workers** — Decomposer and quality gate use `claude-opus-5-5`, workers use `claude-haiku-5-5` (pinned in `models.py`)
 - **File-level conflict detection** — Pessimistic locking via `_file_locks` map
 - **Topological sort for parallel groups** — `SwarmPlan.parallel_groups` property
 - **Session recording** — Every event saved to `~/.claude-swarm/sessions/` as JSONL

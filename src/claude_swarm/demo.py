@@ -10,6 +10,7 @@ from __future__ import annotations
 import asyncio
 import random
 
+from .models import PLANNER_MODEL
 from .types import (
     AgentStatus,
     FileConflict,
@@ -147,7 +148,7 @@ def _build_demo_plan(scenario_key: str | None = None) -> SwarmPlan:
     return SwarmPlan(
         original_prompt=scenario["prompt"],
         tasks=tasks,
-        model_used="opus",
+        model_used=PLANNER_MODEL,
     )
 
 
@@ -174,7 +175,7 @@ async def run_demo(
         plan.original_prompt = prompt
 
     # Phase 1: Show the plan
-    ui.console.print("\n[bold blue]Phase 1:[/bold blue] Decomposing task with Opus 4.6...")
+    ui.console.print("\n[bold blue]Phase 1:[/bold blue] Decomposing task with Opus 5.5...")
     await asyncio.sleep(1.5 / speed)
     ui.print_plan(plan)
     await asyncio.sleep(1.0 / speed)

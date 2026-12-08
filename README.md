@@ -15,16 +15,16 @@ Built with the [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk
 You: "Refactor auth module from Express middleware to Next.js API routes"
 
 Claude Swarm:
-  Phase 1:   Opus 4.6 decomposes task into dependency graph
+  Phase 1:   Opus 5.5 decomposes task into dependency graph
   Phase 2:   Parallel agents execute subtasks with live dashboard
-  Phase 2.5: Opus 4.6 Quality Gate reviews all agent outputs
+  Phase 2.5: Opus 5.5 Quality Gate reviews all agent outputs
   Phase 3:   Results summary with costs and session replay
 ```
 
-1. **Task Decomposition** — Describe a complex task. Opus 4.6 analyzes your codebase and breaks it into a dependency graph of subtasks
+1. **Task Decomposition** — Describe a complex task. Opus 5.5 analyzes your codebase and breaks it into a dependency graph of subtasks
 2. **Parallel Agent Spawning** — Independent subtasks run simultaneously via Claude Agent SDK. Dependent tasks wait.
 3. **Real-time Coordination** — File conflict detection prevents agents from stepping on each other. Budget enforcement stops runaway costs.
-4. **Opus Quality Gate** — After agents complete, Opus 4.6 reviews the combined output for correctness, consistency, and completeness
+4. **Opus Quality Gate** — After agents complete, Opus 5.5 reviews the combined output for correctness, consistency, and completeness
 5. **Rich Terminal UI** — `htop`-style dashboard showing agent progress, tool usage, costs, and file conflicts in real-time
 6. **Session Replay** — Every swarm execution is recorded. Replay any session to review what each agent did.
 
@@ -64,7 +64,7 @@ claude-swarm --no-quality-gate "Quick fix: update README"
 │                                                │
 │  Phase 1: Decompose                            │
 │  ┌─────────────────────────────────────────┐   │
-│  │  Opus 4.6 Task Decomposer              │   │
+│  │  Opus 5.5 Task Decomposer              │   │
 │  │  "Add auth" -> [create routes,          │   │
 │  │   add middleware, write tests, review]   │   │
 │  └──────────────┬──────────────────────────┘   │
@@ -94,7 +94,7 @@ claude-swarm --no-quality-gate "Quick fix: update README"
 │                                                │
 │  Phase 2.5: Quality Gate                       │
 │  ┌──────────────────────────────────────────┐  │
-│  │  Opus 4.6 reviews combined agent output  │  │
+│  │  Opus 5.5 reviews combined agent output  │  │
 │  │  Score: 8/10 | Verdict: PASS            │  │
 │  └──────────────────────────────────────────┘  │
 │                                                │
@@ -114,8 +114,8 @@ claude-swarm --no-quality-gate "Quick fix: update README"
 | **File conflict detection** | Pessimistic file locking prevents agents from editing the same file simultaneously |
 | **Budget enforcement** | Hard cost limit — cancels remaining tasks when budget is exceeded |
 | **Cost tracking** | Real-time per-agent and total cost monitoring |
-| **Opus Quality Gate** | Phase 2.5 — Opus 4.6 reviews all agent outputs for correctness and consistency |
-| **Smart model selection** | Opus 4.6 for planning + quality review, Haiku for worker agents (3x cheaper) |
+| **Opus Quality Gate** | Phase 2.5 — Opus 5.5 reviews all agent outputs for correctness and consistency |
+| **Smart model selection** | Opus 5.5 for planning + quality review, Haiku 5.5 for worker agents (~40x cheaper per token) |
 | **Task retry** | Failed tasks are automatically retried with configurable attempt limits |
 | **Demo mode** | `--demo` flag shows animated TUI without API key (great for presentations) |
 | **Session recording** | Every swarm execution recorded as JSONL events |
@@ -132,7 +132,7 @@ claude-swarm [OPTIONS] TASK
 Options:
   -d, --cwd TEXT            Working directory (default: .)
   -n, --max-agents INTEGER  Max concurrent agents (default: 4)
-  -m, --model TEXT          Decomposition model (default: opus)
+  -m, --model TEXT          Decomposition model (default: claude-opus-5-5)
   -b, --budget FLOAT        Max budget in USD (default: 5.0)
   -r, --retry INTEGER       Max retries for failed tasks (default: 1)
   -c, --config PATH         Path to swarm.yaml
@@ -156,19 +156,19 @@ swarm:
   name: full-stack-review
   max_concurrent: 4
   budget_usd: 5.0
-  model: opus
+  model: claude-opus-5-5
 
 agents:
   security-reviewer:
     description: Reviews code for OWASP vulnerabilities
-    model: opus
+    model: claude-opus-5-5
     tools: [Read, Grep, Glob]
     prompt: |
       Analyze the code for SQL injection, XSS, CSRF...
 
   tester:
     description: Writes and runs tests
-    model: haiku
+    model: claude-haiku-5-5
     tools: [Read, Write, Edit, Bash]
     prompt: |
       Write comprehensive tests. Ensure 80% coverage...
@@ -184,18 +184,18 @@ connections:
 
 Claude Swarm auto-detects `swarm.yaml` or `.claude/swarm.yaml` in your project.
 
-## How Opus 4.6 Is Used
+## How Opus 5.5 Is Used
 
-Claude Swarm demonstrates strategic model selection with **two critical Opus 4.6 touchpoints**:
+Claude Swarm demonstrates strategic model selection with **two critical Opus 5.5 touchpoints**:
 
 ### Phase 1: Task Decomposition (Planning)
-Opus 4.6 handles the hardest reasoning task — analyzing your codebase, understanding the architecture, identifying dependencies between subtasks, and producing a parallelizable execution plan. This requires deep understanding of code relationships and optimal task splitting.
+Opus 5.5 handles the hardest reasoning task — analyzing your codebase, understanding the architecture, identifying dependencies between subtasks, and producing a parallelizable execution plan. This requires deep understanding of code relationships and optimal task splitting.
 
 ### Phase 2: Worker Execution
-Haiku handles the parallelizable work — each agent follows focused instructions from the plan. Using Haiku here is 3x cheaper while maintaining 90% of Sonnet's capability for focused tasks.
+Haiku handles the parallelizable work — each agent follows focused instructions from the plan. Haiku 5.5 costs about 1/40th of Opus 5.5 per token, which suits focused, well-specified subtasks.
 
 ### Phase 2.5: Quality Gate (Review)
-After all agents complete, Opus 4.6 reviews the combined output. It checks for integration issues between agents' work, missed edge cases, security concerns, and whether the original task was fully addressed. This catches problems that individual agents can't see.
+After all agents complete, Opus 5.5 reviews the combined output. It checks for integration issues between agents' work, missed edge cases, security concerns, and whether the original task was fully addressed. This catches problems that individual agents can't see.
 
 This mirrors real engineering team structure: **a senior architect designs the plan, junior engineers execute in parallel, and the senior reviews the combined result**.
 
@@ -229,9 +229,9 @@ ruff check src/ tests/
 src/claude_swarm/
   cli.py           CLI entry point (Click group + subcommands)
   types.py         Core dataclasses (SwarmTask, SwarmPlan, etc.)
-  decomposer.py    Opus 4.6 task decomposition
+  decomposer.py    Opus 5.5 task decomposition
   orchestrator.py  Parallel execution with file locks, budget, retries
-  quality_gate.py  Opus 4.6 quality review of agent outputs
+  quality_gate.py  Opus 5.5 quality review of agent outputs
   demo.py          Demo simulation with animated TUI
   config.py        YAML swarm topology configuration
   session.py       JSONL event recording and replay

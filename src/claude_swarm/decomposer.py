@@ -1,4 +1,4 @@
-"""Task Decomposer — Uses Opus 4.6 to break complex tasks into a dependency graph."""
+"""Task Decomposer — Uses Opus 5.5 to break complex tasks into a dependency graph."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ import uuid
 from claude_agent_sdk import ClaudeAgentOptions, query
 from claude_agent_sdk.types import AssistantMessage, ResultMessage, TextBlock
 
+from .models import PLANNER_MODEL
 from .types import SwarmPlan, SwarmTask, TaskStatus
 
 DECOMPOSE_SYSTEM_PROMPT = """You are a task decomposition expert. \
@@ -54,14 +55,14 @@ IMPORTANT:
 async def decompose_task(
     prompt: str,
     cwd: str,
-    model: str = "opus",
+    model: str = PLANNER_MODEL,
 ) -> SwarmPlan:
-    """Use Opus 4.6 to decompose a complex task into a dependency graph.
+    """Use Opus 5.5 to decompose a complex task into a dependency graph.
 
     Args:
         prompt: The complex task description
         cwd: Working directory for the project
-        model: Model to use for decomposition (default: opus for best reasoning)
+        model: Model to use for decomposition (default: Opus 5.5 for best reasoning)
 
     Returns:
         SwarmPlan with tasks and dependency information

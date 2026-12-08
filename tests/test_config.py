@@ -1,6 +1,7 @@
 """Tests for YAML configuration loading."""
 
 from claude_swarm.config import SwarmConfig
+from claude_swarm.models import PLANNER_MODEL, WORKER_MODEL
 
 
 def test_config_from_dict_minimal() -> None:
@@ -32,7 +33,7 @@ def test_config_from_dict_with_agents() -> None:
     assert config.max_concurrent == 2
     assert len(config.agents) == 2
     assert config.agents["security"].model == "opus"
-    assert config.agents["tester"].model == "haiku"  # default
+    assert config.agents["tester"].model == WORKER_MODEL  # default
 
 
 def test_config_from_dict_with_connections() -> None:
@@ -72,5 +73,5 @@ def test_get_agent_tools_with_fallback() -> None:
 def test_config_defaults() -> None:
     config = SwarmConfig()
     assert config.name == "default"
-    assert config.model == "opus"
+    assert config.model == PLANNER_MODEL
     assert config.max_concurrent == 4

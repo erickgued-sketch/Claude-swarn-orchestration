@@ -2,13 +2,14 @@
 
 
 from claude_swarm.demo import DEMO_SCENARIOS, _build_demo_plan
+from claude_swarm.models import PLANNER_MODEL
 
 
 def test_build_demo_plan_auth() -> None:
     plan = _build_demo_plan("auth")
     assert plan.task_count == 5
     assert plan.original_prompt == DEMO_SCENARIOS["auth"]["prompt"]
-    assert plan.model_used == "opus"
+    assert plan.model_used == PLANNER_MODEL
 
 
 def test_build_demo_plan_api() -> None:

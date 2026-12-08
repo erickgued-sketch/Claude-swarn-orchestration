@@ -9,13 +9,19 @@ import sys
 import click
 
 from . import __version__
+from .models import PLANNER_MODEL
 
 
 @click.group(invoke_without_command=True)
 @click.argument("task", required=False)
 @click.option("--cwd", "-d", default=".", help="Working directory for the project")
 @click.option("--max-agents", "-n", default=4, help="Maximum concurrent agents (default: 4)")
-@click.option("--model", "-m", default="opus", help="Model for task decomposition (default: opus)")
+@click.option(
+    "--model",
+    "-m",
+    default=PLANNER_MODEL,
+    help=f"Model for task decomposition (default: {PLANNER_MODEL})",
+)
 @click.option("--dry-run", is_flag=True, help="Show plan without executing")
 @click.option("--no-ui", is_flag=True, help="Disable rich terminal UI")
 @click.option("--budget", "-b", default=5.0, help="Maximum total budget in USD (default: 5.0)")
@@ -230,7 +236,7 @@ async def _run_swarm(
     recorder.start(prompt=task, cwd=cwd)
 
     # Phase 1: Decompose
-    ui.console.print("[bold blue]Phase 1:[/bold blue] Decomposing task with Opus 4.6...")
+    ui.console.print("[bold blue]Phase 1:[/bold blue] Decomposing task with Opus 5.5...")
     plan = await decompose_task(prompt=task, cwd=cwd, model=model)
     ui.print_plan(plan)
 
@@ -302,7 +308,7 @@ async def _run_swarm(
     # Phase 2.5: Quality Gate (Opus reviews agent outputs)
     quality_report = None
     if quality_gate and result.completed_tasks:
-        ui.console.print("\n[bold magenta]Phase 2.5:[/bold magenta] Opus 4.6 Quality Gate...")
+        ui.console.print("\n[bold magenta]Phase 2.5:[/bold magenta] Opus 5.5 Quality Gate...")
         try:
             from .quality_gate import run_quality_gate
 
