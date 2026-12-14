@@ -1,0 +1,26 @@
+
+## Agente 08 — Finanzas y Operaciones (referencias de coste) — 2026-12-14
+- https://www.zaragoza.es/sede/servicio/contratacion-publica/6499 — CUL 01-2024 Proyección video-mapping (56.000 € licitación; adjudicado 55.897 € sin IVA)
+- https://zaragoza.es/sede/servicio/contratacion-publica/5164 — TUR 53-2021 Video mapping Goya fachada Ayuntamiento (60.000 € sin IVA)
+- https://zaragoza.es/sede/servicio/contratacion-publica/5998 — Suministro equipamiento proyección fachada Ayuntamiento 2023 (52.480 € sin IVA)
+- https://zaragoza.es/cont/vistas/portal/ervicio/cultura/doc/2026/TEXTO_REGULADOR_AUDITORIO_2026.pdf — Tarifas Auditorio de Zaragoza 2026 (no descargado; cifras pendientes)
+- https://zaragoza.es/sede/portal/cultura/precios-privados/2022/auditorio — Precios privados Auditorio (comisión OPC 10 %)
+- https://www.zaragoza.es/contenidos/normativa/ordenanzas-fiscales/2025/ord-27-2025.pdf — Ordenanza fiscal 27/2025 (Palacio de Congresos)
+- https://zaragoza.es/sede/portal/turismo/es-util/servicio/noticia/detail/313864 — Nuevo mobiliario urbano/mupis Zaragoza
+- https://global.com/es/wp-content/uploads/2026/02/Modelo-Condiciones-Generales-Entorno-Ferroviario-2026.pdf — Condiciones Global entorno ferroviario 2026 (5 €/semana/mupi fijación+electricidad)
+- https://www.muchoneumatico.com/blog/?p=13470 — Rotulación flota 1.200–2.500 €/vehículo ligero
+- https://www.habitissimo.es/presupuestos/rotulos — Precios rotulación/lonas
+- https://contratos.gobierto.es/licitaciones/4926288 — Alquiler iluminación ornamental (Burela)
+- https://www.cronoshare.com/cuanto-cuesta/servicio-catering-eventos — Precios catering
+- https://trustlocal.es/coste/empresas-catering-coste/ — Precios catering/banquete
+- https://www.cronoshare.com/cuanto-cuesta/video-empresas — Precios vídeo corporativo básico
+- https://www.boe.es/boe/dias/2026/06/25/pdfs/BOE-B-2026-21600.pdf — Escenografía exposición Born CCM (463.244,95 €)
+- https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/281611 — Acuerdo marco exposiciones Metro de Madrid (400.000 €)
+- https://BOE.ES/boe/dias/2024/03/13/pdfs/BOE-B-2024-8802.pdf — Licitaciones museografía (referencia)
+- https://www.misterworker.com/es/portwest/polo-de-senora-naples-negro-b209bkr/68674.html — Polo Portwest
+- https://es.rs-online.com/web/p/polos/0672660 — Polo Blaklader
+- https://es.rs-online.com/web/p/polos/2813434 — Polo Mascot
+- https://kdp.amazon.com/es_ES/help/topic/G201834340 — Costes impresión tapa dura (techo POD)
+- https://www.lulu.com/es/create/print-books — Lulu tapa dura
+- https://es.semrush.com/agencies/list/public-relations/spain/enterprise-business — Mínimos agencias PR España
+- https://core.ac.uk/download/51401895.pdf — Modelo fee mensual agencias (U. Vigo)
