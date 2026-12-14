@@ -78,7 +78,7 @@ def text(slide, content, x, y, w, h, *, size=16, font=SANS, color=INK, bold=Fals
     return tb
 
 
-def rect(slide, x, y, w, h, color, *, line=None, line_w=0.75, shape=MSO_SHAPE.RECTANGLE, name=None):
+def rect(slide, x, y, w, h, color, *, line=None, line_w=0.75, shape=MSO_SHAPE.RECTANGLE, name=None, alpha=None):
     sh = slide.shapes.add_shape(shape, I(x), I(y), I(w), I(h))
     if name:
         sh.name = name
@@ -87,6 +87,9 @@ def rect(slide, x, y, w, h, color, *, line=None, line_w=0.75, shape=MSO_SHAPE.RE
     else:
         sh.fill.solid()
         sh.fill.fore_color.rgb = color
+        if alpha is not None:
+            clr = sh.fill._xPr.find(qn("a:solidFill")).find(qn("a:srgbClr"))
+            etree.SubElement(clr, qn("a:alpha")).set("val", str(int(alpha * 100000)))
     if line is None:
         sh.line.fill.background()
     else:

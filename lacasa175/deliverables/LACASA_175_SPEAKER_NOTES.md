@@ -28,10 +28,10 @@ MENSAJE: la coincidencia 175 / 45 / 40 es una ventaja que solo Lacasa tiene en 2
 Pregunta probable (CEO): «¿No se diluye la marca Lacasa entre tantas marcas?» Respuesta: al contrario; el aniversario es el paraguas que hace visible que todas son Lacasa.
 Transición: «¿Cómo convierte una gran compañía un aniversario en algo más que una fiesta? Hay un precedente muy reciente.»
 
-## 04 · Bimbo 80 demostró que un aniversario puede convertirse en una plataforma de marca, producto y experiencia
+## 04 · Bimbo 80 convirtió su aniversario en una plataforma de marca, producto y experiencia
 
 MENSAJE: no proponemos copiar a Bimbo, sino igualar su nivel de integración.
-- Lo relevante de Bimbo 80 es que el aniversario tocó a la vez el legado (MiBIMBO), el producto (rebanada más grande, campaña 360º de Ogilvy), una experiencia monumental y sensorial (tostadora de 6 m en Callao) y a las personas.
+- Lo relevante de Bimbo 80 es que el aniversario tocó a la vez el legado (MiBIMBO), el producto (rebanada más grande, campaña 360º de Ogilvy), una experiencia monumental y sensorial (tostadora de 6 m en Callao) y a las personas (discurso que compartió el aniversario con más de 153.000 colaboradores y libro dedicado a ellos).
 - Lacasa tiene ventajas que Bimbo no tenía: un origen de 175 años, una ciudad con la que se identifica y marcas infantiles icónicas.
 Rigor: no existen datos públicos de ventas atribuibles a la campaña; lo presentamos como aprendizaje estratégico, no como promesa de resultados.
 Transición: «Con esa ambición, ¿qué queremos que pase en 2027?»
@@ -86,7 +86,8 @@ Pregunta probable (Propiedad): «¿Y si no nos dan el permiso?» Hay alternativa
 
 ## 11 · La fábrica de Utebo se viste de historia
 
-MENSAJE: la fábrica es el monumento del aniversario; la ven miles de conductores al día.
+MENSAJE: la fábrica es el monumento del aniversario.
+- Es visible desde la autovía de Logroño, a la entrada de Zaragoza.
 - Intervención gráfica sobre fachada y accesos, iluminación nocturna y zona de bienvenida para visitantes.
 - Siempre sin interferir en la producción: los flujos de visitantes quedan fuera de las zonas de fabricación, con Seguridad y Calidad Alimentaria.
 Las imágenes son visualizaciones: el proyecto real se dibujará sobre el levantamiento de la fachada.
@@ -96,12 +97,12 @@ Las imágenes son visualizaciones: el proyecto real se dibujará sobre el levant
 MENSAJE: visibilidad continua durante todo el año, con un activo que Lacasa ya tiene.
 - Las fotos de la izquierda y arriba a la derecha son reales: la flota de Lacasitos y Conguitos ya es un medio.
 - Propuesta: rotulación 175 de camiones y vehículos comerciales, con prioridad en rutas hacia los principales clientes y en Aragón.
-Pregunta probable (Operaciones): «¿Y la flota subcontratada?» Se coordina con los operadores logísticos; empezamos por la flota propia y de renting.
+Pregunta probable (Operaciones): «¿Y la flota subcontratada?» Se coordina con los operadores logísticos; empezamos por la flota propia.
 
 ## 13 · El aniversario llega al lineal y convierte la historia en una razón para elegir Lacasa frente a la estantería
 
 MENSAJE: el lineal es donde la emoción se convierte en compra.
-- Colección 175: faja, estuche o envase conmemorativo sobre referencias existentes; no cambia la receta y reduce el riesgo industrial.
+- Colección 175: faja, estuche o envase conmemorativo sobre referencias existentes, más una edición limitada inspirada en el archivo de la casa (sujeta a I+D). Es el aprendizaje de Bimbo: el aniversario también se come.
 - La Casita 175: expositor propio con forma de casa, la traducción física de la idea; reúne Lacasa, Lacasitos, Conguitos y Mentolín y gana espacio en cabecera y caja.
 - Triple aniversario: el 13 de junio (45 años de Lacasitos) es una fecha ancla natural para un pico comercial a mitad de año.
 Pregunta probable (Director Comercial): «¿Qué esperamos de los retailers?» Espacio adicional y acciones conjuntas a cambio de una propuesta exclusiva por cliente.
@@ -119,26 +120,20 @@ MENSAJE: nuestro equivalente a MiBIMBO, pero a la medida de Lacasa: experiencial
 - Recomendamos empezar con un formato modular e itinerante, más ágil y con menos riesgo que un museo permanente; la decisión sobre un espacio estable puede tomarse con los resultados de 2027.
 - La foto inferior es real: la visita escolar demuestra que la experiencia de marca ya funciona con familias (requiere consentimiento de imagen para uso externo).
 
-## 16 · 175 años para recordar: el libro y el archivo que harán la historia accesible para siempre
-
-MENSAJE: el libro y el archivo convierten la historia en un activo duradero, no en un recuerdo de un año.
-- El archivo digital conecta con el packaging (QR) y con Casa Lacasa: un mismo contenido, tres puntos de contacto.
-- Rigor: comité de veracidad histórica; las discrepancias de fechas se resuelven con la familia antes de publicar.
-
-## 17 · Las personas son el legado: la plantilla y sus familias, protagonistas de su propio aniversario
+## 16 · Las personas son el legado: la plantilla y sus familias, protagonistas de su propio aniversario
 
 MENSAJE: «gente de la casa» es literal: la plantilla es la primera embajadora del aniversario.
-- Bimbo envió un mensaje a sus colaboradores; nosotros proponemos que la plantilla protagonice la campaña, el libro y la gran noche.
+- Bimbo compartió su aniversario con sus colaboradores; nosotros proponemos que la plantilla protagonice la campaña, el libro y la gran noche.
 - En planta, cualquier prenda o parche cumple las normas de higiene y prevención (gorro y protección obligatorios).
 Pregunta probable (Director Industrial): «¿Interfiere con la producción?» No: las acciones se planifican con RR. HH. y Operaciones fuera de los turnos críticos.
 
-## 18 · La gran noche de la casa: el momento en que Lacasa presenta sus próximos 175 años
+## 17 · La gran noche de la casa: el momento en que Lacasa presenta sus próximos 175 años
 
 MENSAJE: el gran evento es un hito de reputación y de relación con clientes, no solo una fiesta.
 - Tres objetivos: reconocer a las personas, reforzar la relación con clientes estratégicos e instituciones, y presentar públicamente la visión de futuro.
 - Sede y fecha se definirán con la Dirección; proponemos septiembre, fuera de las Fiestas del Pilar.
 
-## 19 · Una sola idea conecta publicidad, digital, prensa, tienda y experiencias durante todo 2027
+## 18 · Una sola idea conecta publicidad, digital, prensa, tienda y experiencias durante todo 2027
 
 MENSAJE: un año entero de aniversario, con cuatro capítulos y una misma idea.
 - T1 Abrimos la casa: identidad 175, teaser, fábrica y flota.
@@ -147,10 +142,16 @@ MENSAJE: un año entero de aniversario, con cuatro capítulos y una misma idea.
 - T4 Los próximos 175: Navidad 175, el libro y la cápsula del tiempo.
 Pregunta probable (CEO): «¿Cuándo empezamos a ver valor?» En el segundo trimestre, con el producto en el lineal; por eso la decisión es urgente.
 
-## 20 · Una celebración con futuro: lo que el aniversario deja a la marca, a las personas y a Aragón
+## 19 · 175 años para recordar: el libro y el archivo que harán la historia accesible para siempre
+
+MENSAJE: el libro y el archivo convierten la historia en un activo duradero, no en un recuerdo de un año.
+- El archivo digital conecta con el packaging (QR) y con Casa Lacasa: un mismo contenido, tres puntos de contacto.
+- Rigor: comité de veracidad histórica; las discrepancias de fechas se resuelven con la familia antes de publicar.
+
+## 20 · Lo que el aniversario deja a la marca, a las personas y a Aragón
 
 MENSAJE: el aniversario no se consume en 2027; deja activos.
-Seis legados: una experiencia que sigue viajando, un archivo abierto, una identidad reutilizable, un libro y un documental, una cápsula del tiempo para 2052 y un compromiso educativo con nuevas generaciones.
+Seis legados: una experiencia que sigue viajando y vuelve a Jaca, una identidad reutilizable, un documental, una cápsula del tiempo para 2052 y un compromiso educativo con nuevas generaciones.
 Rigor: el programa educativo se definirá con la fundación del grupo (Lacasa KKO Foundation) o con otras entidades; no presentamos compromisos ni beneficiarios no aprobados.
 
 ## 21 · Un único movimiento de marca: de la ciudad a cada casa
@@ -165,7 +166,16 @@ CIERRE (60 s)
 «175 años no se celebran todos los días. Hagamos que toda una generación los recuerde.»
 Petición concreta, sin presión artificial: la urgencia es real porque la Colección 175 debe estar en el lineal antes del 13 de junio, y el packaging necesita aprobación en el primer trimestre.
 Siguiente paso: una sesión de validación de la gran idea en enero y, a continuación, un taller de co-creación con los equipos. En pocas semanas presentaríamos el plan de lanzamiento.
+Frase final: «175 años no se celebran todos los días. Hagamos que toda una generación los recuerde.»
 Terminar preguntando: «¿Con quién de su equipo organizamos la sesión de validación?»
+
+PREGUNTAS DIFÍCILES PREPARADAS (Red Team)
+- Propiedad: «¿Cuánto cuesta?» — Proponemos dimensionar la inversión por fases una vez validada la idea; esta sesión decide la ambición, no el presupuesto.
+- CEO: «Si solo hacemos tres cosas, ¿cuáles?» — Colección 175 con La Casita en el lineal, la gran intervención en Zaragoza y «Tu historia en casa». Son las que conectan emoción y compra.
+- CEO: «¿Y los mercados internacionales?» — La Colección 175 y la identidad 175 son exportables; Casa Lacasa puede viajar a ferias y clientes clave.
+- Director Comercial: «¿Qué ganamos en el lineal?» — Espacio adicional en cabecera y caja, propuestas exclusivas por cliente y una fecha ancla (13 de junio) para negociar.
+- Propiedad: «¿Riesgo reputacional con Conguitos?» — Su aniversario en el grupo se trata con el tono actual de la marca y con revisión de Comunicación; si se prefiere, el triple aniversario puede quedarse en Lacasa 175 y Lacasitos 45.
+- Director Industrial: «¿Afecta a la producción?» — Colección 175 trabaja sobre referencias existentes; las visitas quedan fuera de zonas de fabricación.
 
 ## 23 · Fuentes, criterios de rigor y aspectos pendientes de validación
 

@@ -32,6 +32,7 @@ class Crop:
     grad: str = ""     # "", "left", "bottom", "full", "right"
     strength: float = 0.85
     name: str = ""
+    zoom: float = 1.0
 
 
 def source_path(src: str) -> Path:
@@ -47,6 +48,8 @@ def _gradient(size: tuple[int, int], mode: str, strength: float) -> Image.Image:
         for x in range(w):
             if mode == "left":
                 t = max(0.0, 1 - x / (w * 0.72))
+            elif mode == "leftwide":
+                t = min(1.0, max(0.0, 1.25 - x / (w * 0.62)))
             elif mode == "right":
                 t = max(0.0, (x - w * 0.28) / (w * 0.72))
             elif mode == "bottom":
@@ -61,7 +64,7 @@ def _gradient(size: tuple[int, int], mode: str, strength: float) -> Image.Image:
 
 def prepare(c: Crop, dpi: int = 180) -> Path:
     OUT.mkdir(parents=True, exist_ok=True)
-    name = c.name or f"{c.src.split(':')[1].rsplit('.', 1)[0]}_{int(c.w*100)}x{int(c.h*100)}{('_' + c.grad) if c.grad else ''}"
+    name = c.name or f"{c.src.split(':')[1].rsplit('.', 1)[0]}_{int(c.w*100)}x{int(c.h*100)}{('_' + c.grad) if c.grad else ''}{('_z' + str(c.zoom)) if c.zoom > 1 else ''}"
     dst = OUT / f"{name}.jpg"
     if dst.exists():
         return dst
@@ -69,6 +72,12 @@ def prepare(c: Crop, dpi: int = 180) -> Path:
     tw, th = int(c.w * dpi), int(c.h * dpi)
     target = tw / th
     sw, sh = im.size
+    if c.zoom > 1:
+        zw, zh = int(sw / c.zoom), int(sh / c.zoom)
+        zl = int(min(max(c.fx * sw - zw / 2, 0), sw - zw))
+        zt = int(min(max(c.fy * sh - zh / 2, 0), sh - zh))
+        im = im.crop((zl, zt, zl + zw, zt + zh))
+        sw, sh = im.size
     if sw / sh > target:  # too wide: crop width
         nw = int(sh * target)
         left = int(min(max(c.fx * sw - nw / 2, 0), sw - nw))
