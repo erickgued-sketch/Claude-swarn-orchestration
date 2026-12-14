@@ -23,7 +23,7 @@
 
 ¹ Calculado sobre el punto medio con contingencia. La facturación de ~300 M€ es de un ejercicio cerrado en marzo y de perímetro grupo, con discrepancias entre fuentes (ver `research/historia-lacasa.md`, §G). Es solo una referencia de proporción, no un benchmark.
 
-**Recomendación: EMBLEMÁTICO**, con una **envolvente aprobada de 4,0 M€ de proyecto (contingencia incluida) más 0,2 M€ de dotación social**, y una lista de palancas de recorte de unos 0,8 M€ por si los presupuestos reales llegan por encima del punto medio (ver §5).
+**Recomendación: EMBLEMÁTICO**, con una **envolvente aprobada de 4,0 M€ de proyecto (contingencia incluida) más 0,2 M€ de dotación social**, y una lista de palancas de recorte de unos 0,6 M€ (con contingencia) por si los presupuestos reales llegan por encima del punto medio (ver §5).
 
 ---
 
@@ -224,14 +224,14 @@ Valoración cualitativa del Agente 08: de 0 a 3 puntos por público (plantilla, 
 | I03 | Exposición 400 m² | 570 | 8 | 71 | Apuesta: diseñarla modular e itinerante |
 | I12 | Campaña 360 | 857 | 8 | 107 | Amplificador: su eficiencia depende del contenido de I09 e I14 |
 
-**Conclusión del análisis.** Nueve activaciones, que suman unos 1,1 M€ medios (≈ 32 % del coste base de Emblemático), concentran la mayor parte del impacto valorado y están en los tres escenarios. Lo que distingue a los escenarios es el tamaño de cuatro apuestas: **campaña (I12), exposición (I03), gala (I06) y pabellón (I07)**.
+**Conclusión del análisis.** Nueve activaciones, que suman unos 1,0 M€ medios (≈ 29 % del coste base de Emblemático), concentran la mayor parte del impacto valorado y están en los tres escenarios. Lo que distingue a los escenarios es el tamaño de cuatro apuestas: **campaña (I12), exposición (I03), gala (I06) y pabellón (I07)**.
 
 ### 5.2 Análisis incremental
 
 | Salto | Inversión adicional (medio con contingencia) | Qué se compra | Valoración |
 |---|---|---|---|
 | Esencial → Emblemático | +2,45 M€ | Exposición e itinerancia, pabellón urbano, gala completa con clientes e instituciones, 2 oleadas de OOH regional y film, 10 meses de medios digitales, 6 SKU, 60 historias, Lacasitos 45 amplificado, kit internacional | **Alto retorno.** Hace posible el capítulo central «Zaragoza Celebra Lacasa» y la dimensión comercial (cliente y consumidor), que en Esencial apenas existen. Sin este salto, el 175 se queda en un acto interno. |
-| Emblemático → Legado | +3,87 M€ | Espacio permanente de 600 m² (≈ 2,4 M€ medios de base, con obra), OOH nacional, documental, mapping, más medios digitales y más SKU | **Retorno decreciente en 2027.** Más de la mitad del incremento va al espacio permanente, que **no puede abrir en 2027** si se decide en enero: requiere estudio de seguridad industrial, licencias, obra y museografía (12–18 meses). Paga 2027 y rinde a partir de 2028. |
+| Emblemático → Legado | +3,87 M€ | Espacio permanente de 600 m² (≈ 1,9 M€ medios de base con obra y licencias; ≈ 2,2 M€ con contingencia), OOH nacional, documental, mapping, más medios digitales y más SKU | **Retorno decreciente en 2027.** Más de la mitad del incremento va al espacio permanente, que **no puede abrir en 2027** si se decide en enero: requiere estudio de seguridad industrial, licencias, obra y museografía (12–18 meses). Paga 2027 y rinde a partir de 2028. |
 
 ### 5.3 Por qué no los otros dos
 
@@ -247,7 +247,7 @@ Valoración cualitativa del Agente 08: de 0 a 3 puntos por público (plantilla, 
 
 1. **Aprobar Emblemático** con una **envolvente de 4,0 M€ de proyecto** (contingencia incluida; algo por encima del punto medio de 3,85 M€) **más una dotación social de 0,2 M€** (dentro del rango de 150–300 k€). Total: **4,2 M€**.
 2. **Umbral de alerta:** si los presupuestos de las cuatro apuestas (I03, I06, I07, I12) superan en más de un 15 % el punto medio, se activan las palancas de recorte, sin pedir más presupuesto.
-3. **Palancas de recorte** (≈ 0,8 M€ medios en total):
+3. **Palancas de recorte** (≈ 0,53 M€ medios de base; ≈ 0,6 M€ con contingencia):
    - Medios digitales de 10 a 8 meses: −60 k€.
    - Exposición de 400 a 300 m²: −105 k€.
    - Pabellón I07 en formato bajo o trasladado a un recinto privado: −100 a −150 k€.
