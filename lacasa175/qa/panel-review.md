@@ -163,3 +163,72 @@ Lo que está bien: la tipografía serif de titulares, la paleta cacao y oro, el 
     - Diap. 13, internacional: «Colección 175 y Tu historia en casa se pueden adaptar a Portugal y a los mercados clave».
     - Diap. 3, Conguitos: «Celebramos el producto y su historia; la creatividad se revisa con Marca y Legal».
     - Diap. 6: bajar alguna puntuación del camino A a 4 para que la evaluación resulte creíble.
+
+---
+
+## Segunda revisión (tras aplicar las correcciones)
+
+He vuelto a revisar las 23 diapositivas renderizadas y todas las notas. La numeración de esta sección sigue el orden nuevo: el libro es ahora la diap. 19, la gran noche la 17 y la campaña la 18.
+
+### Resuelto
+
+| Corrección | Estado |
+|---|---|
+| 1 · Diap. 8: movimientos alineados con las plataformas | Resuelto. Las bandas ya coinciden y la doble línea ha desaparecido |
+| 2 · Actos y plataformas | Resuelto en lo esencial. La fábrica es la I, la flota la II, el libro va detrás de la campaña con cabecera visible y la 20 ya no repite libro y archivo |
+| 3 · Diap. 13: La Casita y los logotipos | Resuelto. Hay un esquema conceptual nativo de La Casita 175 y los logotipos son Lacasitos, Conguitos y Lacasa |
+| 4 · Bimbo en la diapositiva | Resuelto. Titular «convirtió», discurso del presidente y salvedad en el anexo |
+| 5 · Diap. 21: retrato cortado | Resuelto. Ahora es la imagen de familias, que además aporta el hogar |
+| 6 · Legibilidad | Resuelto en gran parte. Hay degradado en la 15, margen en la 11, «13 de junio» en una línea, titular de dos líneas en la 20 y números de página |
+| 7 · Notas sin verificar (diap. 11 y 12) | Resuelto |
+| 8 · Cierre con la idea y la urgencia | Resuelto en parte (ver abajo) |
+| 9 · Jaca | Resuelto. Aparece en las diap. 8, 15 y 20 |
+| 10 · Edición limitada de producto | Resuelto |
+| 11 · Imagen de la gran idea (diap. 7) | Resuelto en parte. Se ha quitado la tableta electrónica, pero sigue sin verse chocolate |
+| 12 · Preguntas del Red Team en las notas | Resuelto. Inversión por fases, las tres prioridades, mercados internacionales, Conguitos y producción |
+| Camión con identidad 175 y motivo «casa» en fachada y gala | No aplicado, por decisión de coste. Es la principal carencia creativa que queda |
+
+### Defectos pendientes o nuevos
+
+**MUST**
+1. **Notas de la diap. 4:** sigue la frase «Lacasa tiene ventajas que Bimbo no tenía… marcas infantiles icónicas». Es discutible y el CEO viene de Bimbo. Cambiar por: «Lacasa tiene ventajas propias: un origen de 175 años, una ciudad con la que se identifica y marcas infantiles queridas por varias generaciones».
+2. **Notas de la diap. 22:** no coinciden con la diapositiva. Las notas mandan decir «175 años no se celebran todos los días…» y mantienen «co-creación». Alinear la frase final con la que está en pantalla («175 años formando parte de tu casa…») y escribir «cocreación».
+3. **Diap. 13:** la etiqueta «ESQUEMA CONCEPTUAL» tapa la base del dibujo de La Casita. Moverla a la esquina superior izquierda o subir el dibujo.
+
+**SHOULD**
+4. **Diap. 22:** la idea sigue en una línea pequeña en cursiva que se parte en «13 / de junio» y pisa la mano de la niña.
+   - Titular: «175 años formando parte de tu casa.»
+   - Línea inferior: «Empecemos en enero para llegar al 13 de junio.»
+5. **Diap. 16:** en esta diapositiva, «Colección 175» designa los uniformes y choca con la Colección 175 de producto. Cambiar por «Vestuario 175».
+6. **Diap. 20:** «Casa Lacasa» y «Casa Lacasa en Jaca» son casi el mismo punto. Unirlos en «Casa Lacasa, de Zaragoza a Jaca» y liberar el hueco para «Archivo digital abierto» o «Libro 1852–2027». Las notas dicen «Seis legados» y enumeran cinco.
+7. **Diap. 19:** el antetítulo «ACTO 6 · EL LEGADO · PLATAFORMA III» mezcla el acto 6 con una plataforma del acto 5. Cambiar por «ACTO 6 · PLATAFORMA V · EL LIBRO Y EL ARCHIVO».
+8. **Diap. 8:** el titular dice «dos movimientos», pero ahora hay tres bandas, y el orden I·III·IV·II·V se lee raro. Titular: «La idea se activa en dos movimientos y un legado: abrimos nuestra casa y llegamos a la tuya». Valorar renumerar las plataformas en el orden de lectura.
+9. **Diap. 10 y 17:** el antetítulo y el número de página siguen casi ilegibles sobre la zona clara de la imagen. Añadir un degradado superior.
+10. **Pendiente creativo, si hay presupuesto de imagen:**
+    - Diap. 12: el camión con identidad 175.
+    - Diap. 11 y 17: el motivo «casa» en la fachada y la gala.
+    - Diap. 7: chocolate visible en la imagen de la gran idea.
+
+### Puntuaciones (segunda revisión)
+
+| Dimensión | Antes | Ahora | Motivo |
+|---|---|---|---|
+| Estrategia | 7 | **8** | Ahora hay priorización, mercados internacionales, Jaca y una novedad de producto |
+| Creatividad | 7 | **7** | La idea sigue siendo fuerte, pero falta el código visual de «casa» |
+| Storytelling | 6 | **7** | El orden de los actos está arreglado y el cierre recupera la idea, aunque en pequeño |
+| Calidad visual | 7 | **8** | Los defectos visibles graves están corregidos. Quedan detalles menores |
+| Impacto emocional | 7 | **7** | El mosaico ya tiene hogar. La imagen de la gran idea sigue sin producto |
+| Relevancia comercial | 6 | **7** | La Casita se ve y hay edición limitada. El lineal sigue apoyándose sobre todo en los envases |
+| Persuasión ejecutiva | 6 | **7** | Las preguntas difíciles ya están preparadas. El cierre todavía no remata con la idea como titular |
+
+### Test ejecutivo (segunda revisión)
+
+| # | Pregunta | Respuesta | Motivo |
+|---|---|---|---|
+| 1 | ¿Es distinto de una celebración convencional? | **En parte** | La gala, el libro, los uniformes y la cápsula del tiempo siguen siendo convencionales |
+| 2 | ¿La gran idea es memorable? | **Sí** | Sin cambios: es propia y verdadera |
+| 3 | ¿Las activaciones forman un único movimiento? | **En parte, mejor** | La estructura ya es coherente. Falta el código visual común |
+| 4 | ¿Aumenta la presencia en el consumo diario? | **Sí, en lo esencial** | Embudo, ocasiones, La Casita visible y una edición limitada |
+| 5 | ¿Los visuales impresionan? | **En parte** | Zaragoza, la fábrica y Casa Lacasa sí. El camión y la gala son genéricos |
+| 6 | ¿La narración mantiene la atención? | **Sí** | El arco está ordenado y el libro va detrás de la campaña |
+| 7 | ¿El cierre hace que quieran ponerlo en marcha? | **En parte** | La idea y la urgencia están, pero en una línea pequeña y no en el titular |

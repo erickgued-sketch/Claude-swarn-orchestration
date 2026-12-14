@@ -55,6 +55,12 @@ def casita(s, x, y):
     picture(s, L_MENTOLIN, cx - 0.3, y + 1.78, w=0.6)
 
 
+def veil(s):
+    """Soft cacao bands so header and footer stay legible over photography."""
+    rect(s, 0, 0, W, 0.8, CACAO, alpha=0.55)
+    rect(s, 0, 6.95, W, 0.55, CACAO, alpha=0.6)
+
+
 def new(color=PAPER):
     s = prs.slides.add_slide(BLANK)
     bg(s, color)
@@ -192,7 +198,7 @@ text(s, "Fuentes: Grupo Bimbo (nota de prensa MiBIMBO, dic. 2025); Ogilvy Españ
      0.6, 6.82, 12, 0.2, size=7, color=MUTED)
 notes(s, """MENSAJE: no proponemos copiar a Bimbo, sino igualar su nivel de integración.
 - Lo relevante de Bimbo 80 es que el aniversario tocó a la vez el legado (MiBIMBO), el producto (rebanada más grande, campaña 360º de Ogilvy), una experiencia monumental y sensorial (tostadora de 6 m en Callao) y a las personas (discurso que compartió el aniversario con más de 153.000 colaboradores y libro dedicado a ellos).
-- Lacasa tiene ventajas que Bimbo no tenía: un origen de 175 años, una ciudad con la que se identifica y marcas infantiles icónicas.
+- Lacasa tiene ventajas propias: un origen de 175 años, una ciudad con la que se identifica y marcas infantiles queridas por varias generaciones.
 Rigor: no existen datos públicos de ventas atribuibles a la campaña; lo presentamos como aprendizaje estratégico, no como promesa de resultados.
 Transición: «Con esa ambición, ¿qué queremos que pase en 2027?»""")
 
@@ -280,7 +286,7 @@ Imagen: visualización conceptual generada para la propuesta; la producción rea
 # 08 · EL ECOSISTEMA 175
 s = new(PAPER)
 chrome(s, len(prs.slides), "Acto 4 · El ecosistema 175")
-title(s, "La idea se activa en dos movimientos y cinco plataformas:\nabrimos nuestra casa y llegamos a la tuya")
+title(s, "La idea se activa en dos movimientos y un legado:\nabrimos nuestra casa, llegamos a la tuya y construimos futuro")
 pw, gp = 2.27, 0.195
 xs = [0.6 + k * (pw + gp) for k in range(5)]
 bands = [(xs[0], 3 * pw + 2 * gp, CACAO, GOLD_LT, CREMA, "ABRIMOS NUESTRA CASA", "La ciudad, la fábrica, la historia y las personas se abren a todos."),
@@ -349,6 +355,7 @@ Pregunta probable (Director Comercial): «¿Cómo sabremos que vende más chocol
 # 10 · PLATAFORMA I — ZARAGOZA
 s = new(CACAO)
 full_bleed(s, Crop("ai:img11.png", W, H, fx=0.6, grad="leftwide", strength=0.88))
+veil(s)
 chrome(s, len(prs.slides), "Acto 5 · Plataforma I", dark=True)
 text(s, "PLATAFORMA I", 0.78, 1.6, 4, 0.3, size=9.5, bold=True, color=GOLD_LT, spc=3)
 text(s, "Zaragoza,\nla casa de Lacasa", 0.75, 1.95, 6.2, 1.8, size=42, font=SERIF, color=CREMA, ls=1.0)
@@ -367,6 +374,7 @@ Pregunta probable (Propiedad): «¿Y si no nos dan el permiso?» Hay alternativa
 # 11 · LA FÁBRICA
 s = new(CACAO)
 full_bleed(s, Crop("ai:img04.png", W, H, fy=0.55, grad="bottom", strength=0.92))
+veil(s)
 chrome(s, len(prs.slides), "Acto 5 · Plataforma I · La fábrica de Utebo", dark=True)
 text(s, "La fábrica de Utebo se viste de historia", 0.75, 4.55, 9, 0.9, size=33, font=SERIF, color=CREMA)
 text(s, "Fachada, iluminación nocturna y una entrada de visitantes convierten el centro de producción en el gran símbolo visible del aniversario, a pie de autovía.",
@@ -415,7 +423,7 @@ for i, (h, d, c, lab) in enumerate(cards):
         casita(s, cx, 2.25)
     else:
         picture(s, prepare(c), cx, 2.25, 3.9, 2.55)
-    tag(s, lab, cx + 0.12, 4.42)
+    tag(s, lab, cx + 0.12, 2.37 if c is None else 4.42)
     text(s, h, cx, 5.0, 3.9, 0.3, size=10, bold=True, color=GOLD, spc=2)
     text(s, d, cx, 5.35, 3.8, 0.95, size=12.5, color=INK, ls=1.22)
 picture(s, L_LACASITOS, 8.83, 6.28, w=1.25)
@@ -456,6 +464,7 @@ Esto es lo que convierte la campaña en relación directa con el consumidor.""")
 # 15 · PLATAFORMA III — CASA LACASA
 s = new(CACAO)
 full_bleed(s, Crop("ai:img06.png", W, H, fx=0.55, grad="leftwide", strength=0.9))
+veil(s)
 chrome(s, len(prs.slides), "Acto 5 · Plataforma III", dark=True)
 text(s, "PLATAFORMA III · CASA LACASA", 0.78, 1.6, 6, 0.3, size=9.5, bold=True, color=GOLD_LT, spc=3)
 text(s, "La historia se convierte\nen una experiencia que se\ntoca, se huele y se comparte", 0.75, 1.95, 6.4, 2.1, size=34, font=SERIF, color=CREMA, ls=1.02)
@@ -478,7 +487,7 @@ picture(s, prepare(Crop("ai:img13.png", 5.4, 2.1, fy=0.5)), 7.33, 2.25, 5.4, 2.1
 tag(s, CONCEPT, 0.72, 6.22, w=2.03)
 tag(s, CONCEPT, 7.45, 3.97, w=2.03)
 ppl = [
-    ("Colección 175", "Uniformes y prendas conmemorativas compatibles con higiene y prevención."),
+    ("Vestuario 175", "Uniformes y prendas conmemorativas compatibles con higiene y prevención."),
     ("Historias de la casa", "Retratos y testimonios de varias generaciones de trabajadores."),
     ("El día de las familias", "Una jornada de celebración y reconocimiento en casa."),
 ]
@@ -494,6 +503,7 @@ Pregunta probable (Director Industrial): «¿Interfiere con la producción?» No
 # 18 · LA GRAN NOCHE
 s = new(CACAO)
 full_bleed(s, Crop("ai:img10.png", W, H, fy=0.45, grad="bottom", strength=0.95))
+veil(s)
 chrome(s, len(prs.slides), "Acto 5 · La gran celebración", dark=True)
 text(s, "La gran noche de la casa: el momento en que\nLacasa presenta sus próximos 175 años", 0.75, 4.45, 10.5, 1.3, size=34, font=SERIF, color=CREMA, ls=1.04)
 text(s, "Propiedad, plantilla, clientes, instituciones y comunidad en un evento que rinde homenaje a las generaciones que construyeron la compañía y comparte la visión de futuro.",
@@ -549,7 +559,7 @@ Pregunta probable (CEO): «¿Cuándo empezamos a ver valor?» En el segundo trim
 
 # 16 · LIBRO Y ARCHIVO
 s = new(PAPER)
-chrome(s, len(prs.slides), "Acto 6 · El legado · Plataforma III")
+chrome(s, len(prs.slides), "Acto 6 · Plataforma V · El libro y el archivo")
 picture(s, prepare(Crop("ai:img08.png", 5.75, 5.95, fx=0.45)), 0.6, 0.85, 5.75, 5.95)
 tag(s, CONCEPT, 0.72, 6.42)
 text(s, "175 años para recordar: el libro y el archivo que harán la historia accesible para siempre",
@@ -578,8 +588,8 @@ tag(s, CONCEPT, None, 6.42, right=12.61)
 text(s, "Lo que el aniversario deja a la marca,\na las personas y a Aragón",
      0.6, 0.8, 7.7, 1.2, size=27, font=SERIF, color=INK, ls=1.06)
 legacy = [
-    ("Casa Lacasa", "Experiencia itinerante, lista para seguir viajando después de 2027."),
-    ("Casa Lacasa en Jaca", "La experiencia vuelve al origen de la historia, sujeta a permisos."),
+    ("Casa Lacasa", "Experiencia itinerante que sigue viajando después de 2027 y vuelve a Jaca, donde todo empezó."),
+    ("Archivo vivo de historias", "Los recuerdos de «Tu historia en casa», conservados para la marca."),
     ("Identidad 175", "Un sistema visual reutilizable en producto, tienda y comunicación."),
     ("Documental Lacasa 175", "La historia contada por quienes la vivieron."),
     ("Cápsula del tiempo 2052", "Mensajes de la plantilla y de las familias para los próximos 25 años."),
@@ -593,7 +603,7 @@ for i, (h, d) in enumerate(legacy):
     text(s, h, x + 0.6, y, 3.25, 0.4, size=13.5, bold=True, font=SERIF, color=CHOCO)
     text(s, d, x + 0.6, y + 0.42, 3.2, 0.85, size=11, color=INK, ls=1.2)
 notes(s, """MENSAJE: el aniversario no se consume en 2027; deja activos.
-Seis legados: una experiencia que sigue viajando y vuelve a Jaca, una identidad reutilizable, un documental, una cápsula del tiempo para 2052 y un compromiso educativo con nuevas generaciones.
+Seis legados: Casa Lacasa, que sigue viajando y vuelve a Jaca; el archivo vivo de historias de los consumidores; una identidad reutilizable; un documental; una cápsula del tiempo para 2052, y un compromiso educativo con nuevas generaciones.
 Rigor: el programa educativo se definirá con la fundación del grupo (Lacasa KKO Foundation) o con otras entidades; no presentamos compromisos ni beneficiarios no aprobados.""")
 
 # =====================================================================
@@ -626,25 +636,26 @@ Transición al cierre: «Esto es lo que proponemos poner en marcha.»""")
 s = new(CACAO)
 full_bleed(s, Crop("ai:img01.png", W, H, fx=0.72, grad="left", strength=0.97))
 picture(s, LOGO_GOLD, 0.75, 0.7, w=2.0)
-text(s, "175 años de historia merecen una celebración extraordinaria.\nHagamos que sea el comienzo de algo todavía mayor.",
-     0.75, 1.55, 6.6, 2.3, size=27, font=SERIF, color=CREMA, ls=1.1)
-text(s, "PROPONEMOS EMPEZAR EN ENERO", 0.78, 4.1, 6, 0.3, size=9.5, bold=True, color=GOLD_LT, spc=2.5)
+text(s, "175 años formando\nparte de tu casa.", 0.75, 1.5, 6.6, 1.5, size=38, font=SERIF, color=CREMA, ls=1.0)
+text(s, "175 años de historia merecen una celebración extraordinaria. Hagamos que sea el comienzo de algo todavía mayor.",
+     0.78, 3.1, 5.8, 0.9, size=15, font=SERIF, italic=True, color=GOLD_LT, ls=1.2)
+text(s, "PROPONEMOS EMPEZAR EN ENERO", 0.78, 4.25, 6, 0.3, size=9.5, bold=True, color=GOLD_LT, spc=2.5)
 steps = [("01", "Validar la gran idea con la Propiedad y la Dirección."),
          ("02", "Taller de cocreación con los equipos de Lacasa."),
          ("03", "Presentar el plan de lanzamiento y su calendario.")]
 for i, (n, t_) in enumerate(steps):
-    y = 4.48 + i * 0.56
+    y = 4.6 + i * 0.52
     text(s, n, 0.78, y, 0.6, 0.45, size=17, font=SERIF, color=GOLD)
-    text(s, t_, 1.4, y + 0.06, 5.3, 0.45, size=12, color=CREMA)
-hline(s, 0.78, 6.33, 1.2, GOLD, 1.25)
-text(s, "175 años formando parte de tu casa. Empecemos en enero para llegar al 13 de junio.",
-     0.78, 6.45, 5.9, 0.5, size=12.5, font=SERIF, italic=True, color=GOLD_LT)
+    text(s, t_, 1.4, y + 0.06, 5.0, 0.45, size=12, color=CREMA)
+hline(s, 0.78, 6.3, 1.2, GOLD, 1.25)
+text(s, "Empecemos en enero para llegar al 13 de junio.", 0.78, 6.42, 5.0, 0.35, size=12.5, bold=True, color=CREMA)
 tag(s, CONCEPT, None, 6.6, right=12.73)
 notes(s, """CIERRE (60 s)
 «175 años no se celebran todos los días. Hagamos que toda una generación los recuerde.»
 Petición concreta, sin presión artificial: la urgencia es real porque la Colección 175 debe estar en el lineal antes del 13 de junio, y el packaging necesita aprobación en el primer trimestre.
-Siguiente paso: una sesión de validación de la gran idea en enero y, a continuación, un taller de co-creación con los equipos. En pocas semanas presentaríamos el plan de lanzamiento.
-Frase final: «175 años no se celebran todos los días. Hagamos que toda una generación los recuerde.»
+Siguiente paso: una sesión de validación de la gran idea en enero y, a continuación, un taller de cocreación con los equipos. En pocas semanas presentaríamos el plan de lanzamiento.
+En pantalla: «175 años formando parte de tu casa.» y «Empecemos en enero para llegar al 13 de junio.»
+Frase final, de viva voz: «175 años no se celebran todos los días. Hagamos que toda una generación los recuerde.»
 Terminar preguntando: «¿Con quién de su equipo organizamos la sesión de validación?»
 
 PREGUNTAS DIFÍCILES PREPARADAS (Red Team)

@@ -32,7 +32,7 @@ Transición: «¿Cómo convierte una gran compañía un aniversario en algo más
 
 MENSAJE: no proponemos copiar a Bimbo, sino igualar su nivel de integración.
 - Lo relevante de Bimbo 80 es que el aniversario tocó a la vez el legado (MiBIMBO), el producto (rebanada más grande, campaña 360º de Ogilvy), una experiencia monumental y sensorial (tostadora de 6 m en Callao) y a las personas (discurso que compartió el aniversario con más de 153.000 colaboradores y libro dedicado a ellos).
-- Lacasa tiene ventajas que Bimbo no tenía: un origen de 175 años, una ciudad con la que se identifica y marcas infantiles icónicas.
+- Lacasa tiene ventajas propias: un origen de 175 años, una ciudad con la que se identifica y marcas infantiles queridas por varias generaciones.
 Rigor: no existen datos públicos de ventas atribuibles a la campaña; lo presentamos como aprendizaje estratégico, no como promesa de resultados.
 Transición: «Con esa ambición, ¿qué queremos que pase en 2027?»
 
@@ -61,7 +61,7 @@ REVELACIÓN (dejar 3 segundos de silencio antes de hablar).
 La frase de cierre es la mecánica de todo el plan: «abrimos nuestra casa y llegamos a la tuya».
 Imagen: visualización conceptual generada para la propuesta; la producción real se hará con fotografía original.
 
-## 08 · La idea se activa en dos movimientos y cinco plataformas: abrimos nuestra casa y llegamos a la tuya
+## 08 · La idea se activa en dos movimientos y un legado: abrimos nuestra casa, llegamos a la tuya y construimos futuro
 
 MENSAJE: una idea, dos movimientos, cinco plataformas. No son ocho estrategias: es un único movimiento de marca.
 - Abrimos nuestra casa: Zaragoza (I), Casa Lacasa (III) y Gente de la casa (IV) generan notoriedad, emoción y orgullo.
@@ -151,7 +151,7 @@ MENSAJE: el libro y el archivo convierten la historia en un activo duradero, no 
 ## 20 · Lo que el aniversario deja a la marca, a las personas y a Aragón
 
 MENSAJE: el aniversario no se consume en 2027; deja activos.
-Seis legados: una experiencia que sigue viajando y vuelve a Jaca, una identidad reutilizable, un documental, una cápsula del tiempo para 2052 y un compromiso educativo con nuevas generaciones.
+Seis legados: Casa Lacasa, que sigue viajando y vuelve a Jaca; el archivo vivo de historias de los consumidores; una identidad reutilizable; un documental; una cápsula del tiempo para 2052, y un compromiso educativo con nuevas generaciones.
 Rigor: el programa educativo se definirá con la fundación del grupo (Lacasa KKO Foundation) o con otras entidades; no presentamos compromisos ni beneficiarios no aprobados.
 
 ## 21 · Un único movimiento de marca: de la ciudad a cada casa
@@ -160,13 +160,14 @@ MENSAJE: todo lo que hemos visto es una sola campaña, no una lista de iniciativ
 Recorrer el mosaico en el sentido de lectura: la ciudad, la fábrica, la flota, la experiencia, el producto, las personas y la gran noche. Todas responden a la misma idea: 175 años formando parte de tu casa.
 Transición al cierre: «Esto es lo que proponemos poner en marcha.»
 
-## 22 · 175 años de historia merecen una celebración extraordinaria. Hagamos que sea el comienzo de algo todavía mayor.
+## 22 · 175 años formando parte de tu casa.
 
 CIERRE (60 s)
 «175 años no se celebran todos los días. Hagamos que toda una generación los recuerde.»
 Petición concreta, sin presión artificial: la urgencia es real porque la Colección 175 debe estar en el lineal antes del 13 de junio, y el packaging necesita aprobación en el primer trimestre.
-Siguiente paso: una sesión de validación de la gran idea en enero y, a continuación, un taller de co-creación con los equipos. En pocas semanas presentaríamos el plan de lanzamiento.
-Frase final: «175 años no se celebran todos los días. Hagamos que toda una generación los recuerde.»
+Siguiente paso: una sesión de validación de la gran idea en enero y, a continuación, un taller de cocreación con los equipos. En pocas semanas presentaríamos el plan de lanzamiento.
+En pantalla: «175 años formando parte de tu casa.» y «Empecemos en enero para llegar al 13 de junio.»
+Frase final, de viva voz: «175 años no se celebran todos los días. Hagamos que toda una generación los recuerde.»
 Terminar preguntando: «¿Con quién de su equipo organizamos la sesión de validación?»
 
 PREGUNTAS DIFÍCILES PREPARADAS (Red Team)
