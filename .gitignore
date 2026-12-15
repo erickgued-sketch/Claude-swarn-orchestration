@@ -15,3 +15,7 @@ venv/
 *.so
 .coverage
 htmlcov/
+lacasa175/deliverables/01_LACASA_175_Propuesta_Ejecutiva.pdf
+lacasa175/deliverables/01_LACASA_175_Flyer.pdf
+lacasa175/archive/
+lacasa175/production/deck/__pycache__/

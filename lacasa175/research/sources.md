@@ -1,0 +1,185 @@
+
+## Agente 08 — Finanzas y Operaciones (referencias de coste) — 2026-12-14
+- https://www.zaragoza.es/sede/servicio/contratacion-publica/6499 — CUL 01-2024 Proyección video-mapping (56.000 € licitación; adjudicado 55.897 € sin IVA)
+- https://zaragoza.es/sede/servicio/contratacion-publica/5164 — TUR 53-2021 Video mapping Goya fachada Ayuntamiento (60.000 € sin IVA)
+- https://zaragoza.es/sede/servicio/contratacion-publica/5998 — Suministro equipamiento proyección fachada Ayuntamiento 2023 (52.480 € sin IVA)
+- https://zaragoza.es/cont/vistas/portal/ervicio/cultura/doc/2026/TEXTO_REGULADOR_AUDITORIO_2026.pdf — Tarifas Auditorio de Zaragoza 2026 (no descargado; cifras pendientes)
+- https://zaragoza.es/sede/portal/cultura/precios-privados/2022/auditorio — Precios privados Auditorio (comisión OPC 10 %)
+- https://www.zaragoza.es/contenidos/normativa/ordenanzas-fiscales/2025/ord-27-2025.pdf — Ordenanza fiscal 27/2025 (Palacio de Congresos)
+- https://zaragoza.es/sede/portal/turismo/es-util/servicio/noticia/detail/313864 — Nuevo mobiliario urbano/mupis Zaragoza
+- https://global.com/es/wp-content/uploads/2026/02/Modelo-Condiciones-Generales-Entorno-Ferroviario-2026.pdf — Condiciones Global entorno ferroviario 2026 (5 €/semana/mupi fijación+electricidad)
+- https://www.muchoneumatico.com/blog/?p=13470 — Rotulación flota 1.200–2.500 €/vehículo ligero
+- https://www.habitissimo.es/presupuestos/rotulos — Precios rotulación/lonas
+- https://contratos.gobierto.es/licitaciones/4926288 — Alquiler iluminación ornamental (Burela)
+- https://www.cronoshare.com/cuanto-cuesta/servicio-catering-eventos — Precios catering
+- https://trustlocal.es/coste/empresas-catering-coste/ — Precios catering/banquete
+- https://www.cronoshare.com/cuanto-cuesta/video-empresas — Precios vídeo corporativo básico
+- https://www.boe.es/boe/dias/2026/06/25/pdfs/BOE-B-2026-21600.pdf — Escenografía exposición Born CCM (463.244,95 €)
+- https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/281611 — Acuerdo marco exposiciones Metro de Madrid (400.000 €)
+- https://BOE.ES/boe/dias/2024/03/13/pdfs/BOE-B-2024-8802.pdf — Licitaciones museografía (referencia)
+- https://www.misterworker.com/es/portwest/polo-de-senora-naples-negro-b209bkr/68674.html — Polo Portwest
+- https://es.rs-online.com/web/p/polos/0672660 — Polo Blaklader
+- https://es.rs-online.com/web/p/polos/2813434 — Polo Mascot
+- https://kdp.amazon.com/es_ES/help/topic/G201834340 — Costes impresión tapa dura (techo POD)
+- https://www.lulu.com/es/create/print-books — Lulu tapa dura
+- https://es.semrush.com/agencies/list/public-relations/spain/enterprise-business — Mínimos agencias PR España
+- https://core.ac.uk/download/51401895.pdf — Modelo fee mensual agencias (U. Vigo)
+
+## Agente 01 — Research & Fact Checking (historia Lacasa) — 2026-12-14
+> Nota: la descarga directa de páginas estaba bloqueada en la sesión; todo se verificó con los extractos indexados por el buscador. Pendiente: confirmar abriendo cada URL.
+- [Lacasa — Since 1852 (web oficial EN)](https://www.lacasa.es/en/?p=8) — fundación en 1852 en Jaca por Antonio Lacasa; marcas emblemáticas — fecha de consulta 2026-12-14
+- [Grupo Lacasa — página de marcas (EN)](https://grupo.lacasa.es/en/?p=8) — turrones Lacasa, Lacasitos, Conguitos y Mentolín como marcas emblemáticas — fecha de consulta 2026-12-14
+- [Grupo Lacasa® · Historia · Orígenes](https://www.lacasa.es/origenes.html) — José Lacasa Ipiens, hijo del fundador; chocolate y café a finales del s. XIX — fecha de consulta 2026-12-14
+- [Grupo Lacasa® · Historia · 1940-1980](https://www.lacasa.es/anos40-80.html) — traslado de Jaca a Zaragoza en 1939 (Joaquín y José María); fábrica de 1955; Lacasa S.A. en 1972 — fecha de consulta 2026-12-14
+- [Grupo Lacasa® · Historia · Siglo XXI](https://www.lacasa.es/sigloxxi.html) — referencia al 150 aniversario (2002) — fecha de consulta 2026-12-14
+- [Grupo Lacasa — Our History](https://grupo.lacasa.es/en/our-history/) — página oficial de historia (no accesible; solo indexada) — fecha de consulta 2026-12-14
+- [Grupo Lacasa — Tradición y Pasión por el Chocolate (home)](https://grupo.lacasa.es/) — título de la web corporativa — fecha de consulta 2026-12-14
+- [Grupo Lacasa — Compromiso sostenible](https://grupo.lacasa.es/sostenibilidad/) — página de sostenibilidad — fecha de consulta 2026-12-14
+- [Lacasa KKO Foundation (web del grupo)](https://grupo.lacasa.es/en/?p=2395) — fundación del grupo, objetivos, proyectos en Costa de Marfil — fecha de consulta 2026-12-14
+- [Global Compact and SDGs (web del grupo)](https://grupo.lacasa.es/en/?p=2503) — compromiso con los ODS — fecha de consulta 2026-12-14
+- [Grupo Lacasa — misión/valores (EN)](https://grupo.lacasa.es/en/?p=12) — valores corporativos (extracto) — fecha de consulta 2026-12-14
+- [Memoria de Sostenibilidad 2018-2019](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_2018_2019.pdf) — Corporación Chocolates Lacasa S.L. (20-11-1981, Utebo); flota híbrida — fecha de consulta 2026-12-14
+- [Memoria de Sostenibilidad 2019-2020](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_2019_2020.pdf) — fundación en Jaca en 1852; 75 países y 44,8 M€ de exportación — fecha de consulta 2026-12-14
+- [EINF / Memoria 2020-2021 (ES)](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_ES_2020_2021.pdf) — cronología de adquisiciones (1987 Fedimar-Conguitos, 1994 Bombonera Vallisoletana, 1995 La Cibeles, 2010 Hosta Dulcinea, 2018 Bourgogne); 720 empleados; 66 países — fecha de consulta 2026-12-14
+- [Memoria 2020-2021 (EN)](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_EN_2020_2021.pdf) — versión inglesa de la cronología — fecha de consulta 2026-12-14
+- [Memoria 2022-2023 (ES)](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_ES_2022_2023.pdf) — 4.ª y 5.ª generación en la gestión; marcas; mercados — fecha de consulta 2026-12-14
+- [Sustainability Report 2022-2023 (EN)](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_EN_2022_2023.pdf) — estándares GRI; países de exportación — fecha de consulta 2026-12-14
+- [Memoria 2023-2024 (ES)](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_ES_2023_2024.pdf) — misión; 93.000 m²; KKO Foundation (2023); −54 % de emisiones y −65 % de energía — fecha de consulta 2026-12-14
+- [Memoria 2023-2024 (versión 2026)](https://grupo.lacasa.es/wp-content/uploads/2026/04/memoria_responsabilidad_ES_2023_2024_compressed_compressed_compressed_compressed_compressed.pdf) — cifras RSC 2023-24 — fecha de consulta 2026-12-14
+- [Memoria 2024-2025 (ES)](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_ES_2024_2025.pdf) — 5 instalaciones (2 en Utebo, Meres-Siero, Quintanar, Tánger); filiales en Lisboa, Dijon y Buenos Aires; sede en Autovía de Logroño km 14; marcas; visión; Lucar — fecha de consulta 2026-12-14
+- [Memoria responsabilidad (genérica)](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad.pdf) — referencia general — fecha de consulta 2026-12-14
+- [Ara — La historia detrás de los Lacasitos](https://es.ara.cat/economia/empresas/viuda-tubo-analgesicos-maestro-chocolatero-historia-detras-lacasitos_1_5172123.html) — 1939 Zaragoza; 1955 fábrica; 1979 viaje a Italia y Romano Quianelli — fecha de consulta 2026-12-14
+- [Enjoy Zaragoza — Chocolates Lacasa](https://www.enjoyzaragoza.es/chocolates-lacasa/) — traslado en 1939; línea de producción en Utebo — fecha de consulta 2026-12-14
+- [Enjoy Zaragoza — Lacasitos, 13 de junio de 1982](https://www.enjoyzaragoza.es/lacasitos/) — fecha de lanzamiento de Lacasitos — fecha de consulta 2026-12-14
+- [Enjoy Zaragoza — Lacasitos, el dulce que se come en 40 países](https://www.enjoyzaragoza.es/lacasitos-chocolates-lacasa/) — 40 países; fábrica en Utebo — fecha de consulta 2026-12-14
+- [Enjoy Zaragoza — CEO Grupo Lacasa](https://www.enjoyzaragoza.es/ceo-grupo-lacasa/) — Rubén Herrera CEO; Lucas Lacasa, 5.ª generación, consejero delegado — fecha de consulta 2026-12-14
+- [Enjoy Zaragoza — Lacasa KKO Foundation](https://www.enjoyzaragoza.es/lacasa-kko-foundation/) — actividad de la fundación — fecha de consulta 2026-12-14
+- [Infobae — Polémica Conguitos (2020)](https://www.infobae.com/america/mundo/2020/07/19/polemica-en-espana-una-popular-marca-de-chocolates-es-acusada-de-racismo/) — compra de Conguitos en 1987 — fecha de consulta 2026-12-14
+- [La Nación (Ecuador) — La historia del Grupo LACASA](https://lanacion.com.ec/la-historia-del-grupo-lacasa/) — 1987 Conguitos; 1991 ampliación de Utebo; 1994 Uña; 1996 La Cibeles — fecha de consulta 2026-12-14
+- [Indisa — Entrevista a Jorge Valls Capell](https://www.indisa.es/protagonistas/entrevista-jorge-valls-capell-director-general-lacasa-sa) — adquisiciones de P. Mauri, Bombonera Vallisoletana y Chocolates del Norte — fecha de consulta 2026-12-14
+- [TFG UAB — Hernández López (2018)](https://ddd.uab.cat/pub/tfg/2018/195706/TFG_Hernandez_Lopez_Anna.pdf) — rediseño de la identidad visual; fábrica de Utebo en 1979 según la web — fecha de consulta 2026-12-14
+- [Wikipedia EN — Lacasa](https://en.wikipedia.org/wiki/Lacasa) — solo pista; discrepancia sobre el fundador (José Lacasa Piens) — fecha de consulta 2026-12-14
+- [Wikipedia ES — Lacasa S.A.](https://es.wikipedia.org/wiki/Lacasa_S._A.) — solo pista; Utebo ≈1962; muerte de Joaquín — fecha de consulta 2026-12-14
+- [El Español — Las cinco generaciones tras el Chocolate Lacasa](https://www.elespanol.com/reportajes/20260104/generaciones-chocolate-lacasa-imperio-anos-historia-facturados-ano-aragon/1003744068288_0.html) — cinco generaciones; 231 M€; sociedad en 1927 (discrepancia) — fecha de consulta 2026-12-14
+- [El Debate — Obituario de José Carlos Lacasa Echeverría](https://www.eldebate.com/obituarios/20260405/entre-chocolates-familiares-aseguradoras_403341.html) — José Lacasa Ipiens, hijo del fundador; Joaquín y José María; fallecimiento el 29-3-2026 — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa designa a Rubén Herrera como CEO](https://www.alimarket.es/alimentacion/noticia_amp/435823/lacasa-designa-a-ruben-herrera-como-ceo) — nombramiento del CEO — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa nombra a José Vicente Maza director general](https://www.alimarket.es/alimentacion/noticia_amp/236032/lacasa-nombra-a-jose-vicente-maza-director-general-del-grupo) — Lucas Lacasa Horno, hijo de Mariano Lacasa Echeverría — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa compra los activos de Chocolaterie de Bourgogne](https://www.alimarket.es/alimentacion/noticia_amp/261847/lacasa-compra-los-activos-de-la-francesa-chocolaterie-de-bourgogne) — adquisición en Dijon (2018) — fecha de consulta 2026-12-14
+- [Réussir — Reprise partielle par Lacasa](https://www.reussir.fr/lesmarches/la-chocolaterie-de-bourgogne-reprise-partiellement-par-lacasa) — 65 de 185 empleos — fecha de consulta 2026-12-14
+- [Réussir — Quel avenir pour le site](https://www.reussir.fr/lesmarches/quel-avenir-pour-le-site-de-la-chocolaterie-de-bourgogne) — cierre posterior del sitio de Dijon — fecha de consulta 2026-12-14
+- [macommune.info — Validación judicial de la compra](https://www.macommune.info/la-justice-valide-la-reprise-partielle-de-la-chocolaterie-de-bourgogne-175304) — tribunal de Dijon, 2018 — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa logra con Macao un socio para Dulcinea](https://www.alimarket.es/alimentacion/noticia_amp/26169/lacasa-logra-con-macao-un-socio-para-el-negocio-industrial-de-dulcinea) — Ibercacao/Hosta Dulcinea (2010) — fecha de consulta 2026-12-14
+- [Alimarket — Bombonera del Cacao adquiere el 10 % de Naboz Nieto en Ibercacao](https://www.alimarket.es/alimentacion/noticia_amp/63046/bombonera-del-cacao-adquiere-el-10--de-naboz-nieto-en-ibercacao---dulcinea--) — accionariado de Ibercacao (2011) — fecha de consulta 2026-12-14
+- [Alimarket — búsqueda "Ibercacao"](https://www.alimarket.es/buscador_avanzado/frase-ibercacao/clases-noticias) — 100 % de Ibercacao (feb. 2021); venta de un complejo fabril (11-2021) — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa supera los 200 M€](https://www.alimarket.es/alimentacion/noticia_amp/375984/el-grupo-lacasa-supera-los-200-m--de-ingresos-con-ibercacao-como-principal-motor-e-impulsa-las-inversiones) — >200 M€ en 2022/23 — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa se acerca a los 300 M€](https://www.alimarket.es/alimentacion/noticia/413790/el-grupo-lacasa-se-acerca-a-los-300-m-de-ingresos-e-invierte-en-aumento-de-capacidad) — ≈300 M€; inversión en capacidad — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa y KKO se unen en una fundación](https://www.alimarket.es/alimentacion/noticia/385450/lacasa-y-kko-se-unen-en-una-fundacion-social-para-costa-de-marfil) — creación de Lacasa KKO Foundation — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa invierte en transporte sostenible](https://www.alimarket.es/alimentacion/noticia_amp/285160/lacasa-invierte-en-transporte-sostenible-y-conecta-en-redes-sociales) — flota híbrida — fecha de consulta 2026-12-14
+- [Alimarket — Lacasa amplía helados con Lacrem](https://www.alimarket.es/alimentacion/noticia_amp/374857/lacasa-amplia-su-catalogo-de-helados-en-alianza-con-lacrem-y-alcanza-once-referencias) — 11 referencias de helados — fecha de consulta 2026-12-14
+- [Sweetpress — Lacasa intensifica su apuesta internacional ante su 175 aniversario](https://www.sweetpress.com/actualidad/chocolates-y-cacao/grupo-lacasa-intensifica-su-apuesta-internacional-ante-su-175-aniversario-PA20463084) — anuncio del 175 aniversario; 25 % exterior; True Roots — fecha de consulta 2026-12-14
+- [Sweetpress TV — Lacasa prepara su próxima etapa tras alcanzar los 300 millones](https://www.sweetpress.com/sweet-press-tv/grupo-lacasa-prepara-su-proxima-etapa-de-crecimiento-tras-alcanzar-los-300-millones-OP20492851) — 300 M€ récord; Fernando Renta — fecha de consulta 2026-12-14
+- [Sweetpress — Del origen al lineal](https://www.sweetpress.com/entrevistas/del-origen-al-lineal-la-estrategia-de-futuro-de-grupo-lacasa-CC20662055) — estrategia de origen del cacao — fecha de consulta 2026-12-14
+- [Sweetpress — "Nuestro próximo reto es rebasar los 300 millones"](https://www.sweetpress.com/entrevistas/grupo-lacasa-nuestro-proximo-reto-es-rebasar-los-300-millones-en-facturacion-KG18696084) — 230 y 275 M€; 25 % fuera de España; ≈800 empleados; 5 fábricas — fecha de consulta 2026-12-14
+- [Sweetpress — "Cumplimos el objetivo de facturar cerca de 300 millones"](https://www.sweetpress.com/actualidad/chocolates-y-cacao/grupo-lacasa-cumplimos-el-objetivo-de-facturar-cerca-de-300-millones-este-ejercicio-OL20180680) — cierre del ejercicio en marzo — fecha de consulta 2026-12-14
+- [Sweetpress — "El negocio internacional es clave"](https://www.sweetpress.com/entrevistas/grupo-lacasa-el-negocio-internacional-es-clave-en-nuestra-estrategia-global-NC19394669) — internacionalización — fecha de consulta 2026-12-14
+- [Sweetpress — Lacasa reconocido por su estrategia de sostenibilidad](https://www.sweetpress.com/actualidad/grupo-lacasa-reconocido-por-su-estrategia-de-sostenibilidad-EPSP28745) — reconocimiento (premio y año sin identificar) — fecha de consulta 2026-12-14
+- [Medias24 — Lacasa finalise l'acquisition de Lucar à Tanger](https://medias24.com/2025/09/25/lespagnol-lacasa-finalise-lacquisition-de-lucar-a-tanger/) — compra de Lucar (25-9-2025) — fecha de consulta 2026-12-14
+- [Executive Digest — Dona dos Conguitos compra empresa em Marrocos](https://executivedigest.sapo.pt/dona-dos-conguitos-compra-empresa-de-cremes-para-barrar-e-tabletes-de-chocolate-em-marrocos/) — Lucar; fábrica Dulcinea en Tánger (2020); 50 empleados — fecha de consulta 2026-12-14
+- [Food Business MEA — Lacasa acquires 22.3% stake in KKO International](https://www.foodbusinessmea.com/lacasa-acquires-22-3-stake-in-kko-international-launches-cote-divoire-chocolate-joint-venture/) — participación del 22,3 % y joint venture en Costa de Marfil (abril de 2026) — fecha de consulta 2026-12-14
+- [Mercado — Lacasa compra el 22,32 % de KKO International](https://mercado.com.ar/negocios/grupo-lacasa-compra-el-2232-de-kko-international-y-suma-un-asiento-directivo) — participación y puesto en el consejo — fecha de consulta 2026-12-14
+- [Pulse — Lacasa acquires 22.3% stake in KKO for $5.5M](https://www.pulse.bot/food-and-beverage/deals/lacasa-acquires-223-stake-in-kko-international-for-55m-55562092-f24a-4fd4-8f7c-023385ed7842/) — importe y fecha (agregador) — fecha de consulta 2026-12-14
+- [Exteriores — La Fundación Lacasa KKO, solidaria con Bocanda](https://www.exteriores.gob.es/Embajadas/abidjan/es/Comunicacion/Noticias/Paginas/Articulos/LA-FUNDACION-ESPANOLA-LACASA-KKO-SOLIDARIA-CON-BOCANDA.aspx) — 3.ª aula de la Escuela Lacasa KKO (10-2-2026) — fecha de consulta 2026-12-14
+- [KOACI — De Bocanda à la Fondation Félix Houphouët-Boigny](https://www.koaci.com/index.php/article/2026/02/17/cote-divoire/politique/cote-divoire-de-bocanda-a-la-fondation-felix-houphouet-boigny-lespagne-sactive_194445.html) — inauguración en Bocanda — fecha de consulta 2026-12-14
+- [Los Andes — Nace Lacasa KKO Foundation](https://www.losandes.com.ar/espacio-de-marca/nace-lacasa-kko-foundation-la-fundacion-de-grupo-lacasa) — creación de la fundación; Bocanda — fecha de consulta 2026-12-14
+- [Ámbito — Desde la semilla a la escuela](https://www.ambito.com/informacion-general/desde-la-semilla-la-escuela-como-el-cacao-impulsa-el-cambio-costa-marfil-n6146308) — proyectos educativos en Costa de Marfil — fecha de consulta 2026-12-14
+- [iProfesional — Lacasa refuerza su plan en Argentina](https://www.iprofesional.com/negocios/448489-una-historica-marca-de-chocolates-de-espana-refuerza-su-plan-de-negocios-en-argentina) — quinta generación; Argentina — fecha de consulta 2026-12-14
+- [Brands of Spain — Grupo Lacasa](https://brandsofspain.com/miembro/grupo-lacasa/) — marcas emblemáticas — fecha de consulta 2026-12-14
+- [Iberinform — Lacasa S.A.](https://www.iberinform.es/empresa/643272/lacasa) — CIF A50025519; Ctra. de Logroño km 14, Utebo — fecha de consulta 2026-12-14
+- [Modaes — Grupo Íllice gana el pulso legal a Lacasa por Conguitos](https://www.modaes.com/back-stage/grupo-illice-gana-el-pulso-legal-a-lacasa-por-hacerse-con-la-marca-conguitos) — litigio de marca — fecha de consulta 2026-12-14
+- [UN Global Compact — Grupo Chocolates Lacasa](https://unglobalcompact.org/what-is-gc/participants/152647-GRUPO-CHOCOLATES-LACASA) — adhesión al Pacto Mundial — fecha de consulta 2026-12-14
+
+## Agente 01b — Benchmark y territorio (nota: WebFetch bloqueado en sesión; verificación vía resultados de búsqueda)
+- [Grupo Bimbo – 80 aniversario y Museo Interactivo Bimbo (nota oficial)](https://www.grupobimbo.com/en/press/releases/innovation/grupo-bimbo-celebrates-its-80th-anniversary-opening-bimbo-interactive) — inauguración 2/12/2025, MiBIMBO como hito del 80 aniversario (vía buscador; fetch directo bloqueado) — consulta 2026-12-14
+- [Grupo Bimbo – Our Bimbo Interactive Museum opens its doors to the public](https://www.grupobimbo.com/en/press/releases/community/our-bimbo-interactive-museum-opens-its-doors-public) — apertura al público 20/01/2026 — consulta 2026-12-14
+- [Expansión – Grupo Bimbo inaugura un museo interactivo](https://expansion.mx/tendencias/2025/12/05/grupo-bimbo-inaugura-un-museo-interactivo) — 11 zonas, ubicación Centro Histórico — consulta 2026-12-14
+- [El Congresista – Bimbo inaugura museo interactivo CDMX 80 aniversario](https://elcongresista.mx/politica/nacional/grupo-bimbo-inaugura-museo-interactivo-cdmx-80-aniversario) — meta >220.000 visitantes/año (previsión) — consulta 2026-12-14
+- [Time Out México – Museo Interactivo Bimbo](https://www.timeoutmexico.mx/ciudad-de-mexico/museos-y-centros-culturales/museo-interactivo-bimbo) — edificio años 60 remodelado, narrativa centrada en la empresa — consulta 2026-12-14
+- [El Universal – Abre nuevo museo interactivo sobre la historia del pan](https://www.eluniversal.com.mx/cultura/conjunta-la-historia-de-grupo-bimbo-en-un-museo-inicia-operaciones-el-museo-interactivo-bimbo/) — 80 experiencias, superficie/capacidad — consulta 2026-12-14
+- [Milenio – Bimbo abre MiBIMBO](https://www.milenio.com/negocios/bimbo-abre-mibimbo-museo-interactivo-celebra-80-anos) — apertura y contenidos — consulta 2026-12-14
+- [Particle – Grupo Bimbo opens MiBIMBO](https://particle.news/story/grupo-bimbo-opens-mibimbo-interactive-museum-in-mexico-city-for-80th-anniversary) — capacidad 500–600, causa oso negro (programa Huellas/SEMARNAT) — consulta 2026-12-14
+- [Lindt Home of Chocolate – récord 2023 >750.000 visitantes](https://www.lindt-home-of-chocolate.com/en/press/medienmitteilung-lindt-home-of-chocolate-feiert-rekordjahr-mit-ueber-750000-besuchenden/) — 752.053 visitantes 2023 — consulta 2026-12-14
+- [Lindt Home of Chocolate – 500.000 visitantes en 2022](https://www.lindt-home-of-chocolate.com/en/press/press-release-lindt-home-of-chocolate-welcomes-500000-visitors-in-2022/) — 500.738 visitantes 2022 — consulta 2026-12-14
+- [Smithsonian – Lindt opens world's biggest chocolate museum](https://www.smithsonianmag.com/smart-news/lindt-opens-worlds-biggest-chocolate-museum-switzerland-180975919/) — apertura sept. 2020, fuente 9 m — consulta 2026-12-14
+- [Travel Extra – Guinness Storehouse 1,65 M visitantes](https://www.travelextra.ie/guinness-storehouse-most-visited-attraction-in-ireland-for-15th-successive-year/) — cifra compañía 2024 — consulta 2026-12-14
+- [Travel Extra – Fáilte Ireland 2024 (Phoenix Park primero)](https://www.travelextra.ie/failte-ireland-visitor-attractions-survey-reveals-phoenix-park-visitor-centre-top/) — 1.595.372 visitantes Guinness 2024 — consulta 2026-12-14
+- [Wikipedia – Heineken Experience](https://en.wikipedia.org/wiki/Heineken_Experience) — fechas apertura/reapertura 2008 — consulta 2026-12-14
+- [Reason Why – Heineken 150 aniversario "Piensa en verde"](https://www.reasonwhy.es/actualidad/heineken-recupera-famoso-eslogan-piensa-en-verde-campana-celebracion-150-aniversario) — acciones España — consulta 2026-12-14
+- [Kantar – Heineken celebrates 150 years](https://www.kantar.com/nl/Inspiratie/Case-studies/Heineken) — caso campaña 150 — consulta 2026-12-14
+- [HARIBO – Nota Jahrhundert-Mix 2020](https://www.haribo.com/volumes/downloads-global/Press/Germany/Downloads-Pressemitteilungen/2020-08-17_Pressemitteilung_HARIBO-Jahrhundert-Mix_Publikumspresse.pdf) — edición limitada centenario — consulta 2026-12-14
+- [HARIBO – Pop-up Museum abre en Bonn](https://www.haribo.com/volumes/downloads-global/Press/Germany/Downloads-Pressemitteilungen/HARIBO-Pressemitteilung_Das-HARIBO-Pop-up-Museum-eröffnet-in-Bonn.pdf) — museo itinerante Goldbären 100 — consulta 2026-12-14
+- [HARIBO – Deutscher Mediapreis 2023](https://www.haribo.com/volumes/downloads-global/Press/Germany/Downloads-Pressemitteilungen/HARIBO-Pressemitteilung_Deutscher-Mediapreis-2023.pdf) — premio Markenerlebnis & Event — consulta 2026-12-14
+- [Horizont – Haribo Jubiläumskampagne (Thjnk)](https://www.horizont.net/marketing/nachrichten/thjnk-mit-diesen-kleinen-momenten-der-freude-feiert-haribo-grosses-jubilaeum-180067) — campaña 100 años — consulta 2026-12-14
+- [Ferrero – Nutella celebrates 60 years of spreading smiles](https://www.ferrero.com/id/en/news-stories/news/nutella-celebrates-60-years-spreading-smiles) — lanzamiento World Nutella Day 2024 — consulta 2026-12-14
+- [Sky TG24 – Nutella compie 60 anni](https://tg24.sky.it/lifestyle/2024/02/05/nutella-60-anni) — tarros edición limitada — consulta 2026-12-14
+- [Il Sole 24 Ore – 60 years of Nutella MAXXI exhibition](https://en.ilsole24ore.com/art/60-years-of-nutella-maxxi-exhibition-gianduja-supercrema-pasta-AGTJYprB) — exposición MAXXI — consulta 2026-12-14
+- [Gambero Rosso – Buon compleanno Nutella](https://www.gamberorosso.it/notizie/buon-compleanno-nutella/) — cumpleaños 20 abril, Alba 1964 — consulta 2026-12-14
+- [Marketing Directo – Mahou se viste de dorado 125 años](https://www.marketingdirecto.com/anunciantes-general/con-125-anos-recien-cumplidos-mahou-se-viste-de-dorado-para-celebrarlo) — logotipo dorado, "Juntos 125 años más" — consulta 2026-12-14
+- [Comunidad de Madrid – Archivo Regional fondo documental Mahou 125](https://www.comunidad.madrid/archivos/index.php/es/actividades/noticias/item/2256-el-archivo-regional-muestra-el-fondo-documental-de-mahou-en-el-125-aniversario-de-su-fundacion) — digitalización archivo 26/10/2015 — consulta 2026-12-14
+- [Yllana – Mahou, otros 125 años juntos](https://yllana.com/en/espectaculo/mahou-another-125-years-together/) — obra de teatro gira 7 ciudades — consulta 2026-12-14
+- [Time Out – Restaurante efímero Mahou 26 estrellas Michelin](https://www.timeout.es/madrid/es/blog/26-estrellas-michelin-en-el-nuevo-restaurante-efimero-de-mahou-111215) — acción 125 aniversario — consulta 2026-12-14
+- [Zaragoza.es – Ambar 125 aniversario](https://www.zaragoza.es/sede/portal/turismo/es-util/servicio/noticia/detail/344067) — celebración 125 años La Zaragozana — consulta 2026-12-14
+- [Enjoy Zaragoza – Aniversario Cervezas Ambar](https://www.enjoyzaragoza.es/aniversario-cervezas-ambar/) — campaña "25 cosas antes de los 125" — consulta 2026-12-14
+- [Enjoy Zaragoza – Ambar Fiestas del Pilar](https://www.enjoyzaragoza.es/ambar-fiestas-del-pilar/) — 30 años patrocinador, 125 mujeres Pilar — consulta 2026-12-14
+- [Zaragozala – El arte del origami celebra los 125 años de Ambar](https://zaragozala.com/cultura/exposiciones/el-arte-del-origami-celebra-los-125-anos-de-ambar/) — exposición "La cerveza de papel" — consulta 2026-12-14
+- [Officialpress – Valor cumple 140 años](https://officialpress.es/valor-cumple-140-anos-de-historia-con-una-facturacion-de-casi-128-millones) — facturación ~128 M€, aniversario 2021 — consulta 2026-12-14
+- [Alicante Plaza – Valor 140 aniversario](https://alicanteplaza.es/valor-roza-los-128-millones-de-facturacion-y-se-anota-10-6-de-beneficio-en-su-140-aniversario) — inversión Villajoyosa y Ateca — consulta 2026-12-14
+- [Comunitat Valenciana – Museu Valencià del Xocolate](https://www.comunitatvalenciana.com/es/alacant-alicante/la-vila-joiosa-villajoyosa/museos/museu-valencia-del-xocolate) — museo Valor, reconocimiento — consulta 2026-12-14
+- [Fox News – Museu de la Xocolata](https://www.foxnews.com/travel/museu-de-la-xocolata-spains-sweetest-attraction) — ~150.000 visitantes/año (2015) — consulta 2026-12-14
+- [Vinetur – MEGA récord 58.000 visitantes en 2025](https://www.vinetur.com/2026020595960/el-museo-de-estrella-galicia-presenta-su-agenda-de-ocio-con-record-de-58000-visitantes-en-2025.html) — cifra visitantes MEGA — consulta 2026-12-14
+- [Reason Why – ColaCao 70 años apoyando el deporte](https://www.reasonwhy.es/actualidad/colacao-premio-marketing-deportivo-marcas-apoyo-deporte-espanol-2018) — patrocinio olímpico desde 1972 — consulta 2026-12-14
+- [Lacasa – Since 1852](https://www.lacasa.es/en/?p=8) — fundación Jaca 1852 — consulta 2026-12-14
+- [Grupo Lacasa – Memoria responsabilidad 2024–2025](https://grupo.lacasa.es/content/pdf/memoria_responsabilidad_ES_2024_2025.pdf) — >93.000 m², dos fábricas en Utebo — consulta 2026-12-14
+- [IAEST – Ficha municipal Utebo](https://bonansa.aragon.es/iaest/fic_mun/pdf/50272.pdf) — datos municipales Utebo — consulta 2026-12-14
+- [Auditorio de Zaragoza – The Auditorium](https://auditoriozaragoza.com/en/the-auditorium/) — capacidad conjunta 10.000 — consulta 2026-12-14
+- [Zaragoza.es – Ficha Auditorio (Film Office)](https://www.zaragoza.es/sede/portal/film-office/servicio/filmoffice/76083) — aforos Sala Mozart 1.992, Luis Galve 429, Mariano Gracia 200 — consulta 2026-12-14
+- [Zaragoza.es – Socios ZCB Auditorio](https://www.zaragoza.es/sede/portal/turismo/zcb/organiza-tu-evento/servicio/empresa-zcb/71) — aforos alternativos salas — consulta 2026-12-14
+- [Zaragoza.es – Texto regulador Auditorio 2026](https://zaragoza.es/cont/vistas/portal/ervicio/cultura/doc/2026/TEXTO_REGULADOR_AUDITORIO_2026.pdf) — condiciones de alquiler — consulta 2026-12-14
+- [Zaragoza.es – Precios Auditorio 2025](https://www.zaragoza.es/contenidos/Zaragoza-Cultural/auditorio-precios-25.pdf) — 3 meses antelación, ≥10% taquilla — consulta 2026-12-14
+- [Zaragoza.es – Socios ZCB Palacio de Congresos](https://zaragoza.es/sede/portal/turismo/zcb/organiza-tu-evento/servicio/empresa-zcb/16995) — auditorio ~1.400, multiusos 1.100/750 — consulta 2026-12-14
+- [Zaragoza.es – Palacio de Congresos de Zaragoza](https://www.zaragoza.es/sede/portal/turismo/post/palacio-de-congresos-de-zaragoza) — descripción y auditorio — consulta 2026-12-14
+- [Feria de Zaragoza – Espacios Palacio de Congresos](https://www.feriazaragoza.es/en/recintos/palacio-congresos-zaragoza/espacios-palacio-congresos) — Sala 2008, comercialización — consulta 2026-12-14
+- [Feria de Zaragoza – Espacios Feria](https://www.feriazaragoza.es/en/recintos/feria-zaragoza/espacios-feria-zaragoza) — 360.000 m², 11 pabellones — consulta 2026-12-14
+- [Interempresas – Feria y Palacio de Congresos cierran 2025](https://www.interempresas.net/Agua/618770-Feria-Zaragoza-Palacio-Congresos-cierran-2025-mas-80-ferias-280000-visitantes.html) — >80 ferias, 280.000 visitantes — consulta 2026-12-14
+- [Zaragoza.es – Noticia Espacio Zity Pilar](https://zaragoza.es/sede/servicio/noticia/363527) — 35.776 m², aforo 30.000 — consulta 2026-12-14
+- [Zaragoza.es – Fiestas del Pilar](https://zaragoza.es/sede/portal/cultura/fiestas-pilar/) — portal oficial fiestas — consulta 2026-12-14
+- [Zaragoza.es – Programa Pilar 2026](https://www.zaragoza.es/contenidos/fiestaspilar/programa-pilar26.pdf) — fechas 10–18 oct 2026 — consulta 2026-12-14
+- [Zaragoza.es – Ofrenda de Flores 2026 (balance)](https://www.zaragoza.es/sede/portal/cultura/fiestas-pilar/servicio/noticia/361828) — 134.000 oferentes, 410.000 personas — consulta 2026-12-14
+- [Zaragoza.es – Normas Ofrenda de Flores 2026](https://www.zaragoza.es/sede/portal/cultura/fiestas-pilar/ofrendas/normas) — prohibición plásticos, inscripción — consulta 2026-12-14
+- [Zaragoza.es – Pregón Fiestas del Pilar 2025](https://www.zaragoza.es/sede/portal/turismo/es-util/servicio/noticia/detail/343971) — fechas 4–13 oct 2025, pregón — consulta 2026-12-14
+- [Carnifest – Fiestas del Pilar 2027](https://www.carnifest.com/saragossa-pilar-festival-zaragoza-fiestas-del-pilar-2027/) — previsión 9–17 oct 2027 (no oficial) — consulta 2026-12-14
+- [iCalendario – Día del Pilar 2027](https://icalendario.net/fiestas-religiosas/catolicas-principales/dia-del-pilar) — 12/10/2027 martes — consulta 2026-12-14
+- [Zaragozala – Videomapping torre Pilar 2026](https://zaragozala.com/fiestas-pilar-zaragoza/videomapping-torre-pilar-zaragoza-horarios-2026/) — mapping torre este, horarios — consulta 2026-12-14
+- [Zaragoza.es – Monumental Tour Basílica del Pilar](https://www.zaragoza.es/sede/portal/turismo/es-util/servicio/noticia/detail/335672) — mapping 2024 con apoyo Cabildo — consulta 2026-12-14
+- [Zaragoza.es – ZCB noticia Monumental Tour](https://zaragoza.es/sede/portal/turismo/zcb/servicio/noticia/detail/334348) — organización Ayuntamiento, Cabildo, Turismo de Aragón — consulta 2026-12-14
+- [Zaragoza.es – Video mapping de Goya en fachada del Ayuntamiento](https://zaragoza.es/sede/portal/turismo/es-util/servicio/noticia/detail/303824) — licitación 2021, 72.600 € — consulta 2026-12-14
+- [Zaragoza.es – Contratación CUL 01-2024 video-mapping](https://www.zaragoza.es/sede/servicio/contratacion-publica/6499) — licitación 2024 — consulta 2026-12-14
+- [Zaragoza.es – Comisión seguimiento torres del Pilar con Cabildo](https://www.zaragoza.es/sede/portal/turismo/es-util/servicio/noticia/detail/331248) — Cabildo y patrimonio — consulta 2026-12-14
+- [Zaragoza.es – Trámites Tráfico y Vía Pública: autorizaciones especiales](https://www.zaragoza.es/sede/portal/tramites-servicios/servicio/tramite/materia/2732) — título habilitante, Junta Municipal — consulta 2026-12-14
+- [Zaragoza.es – Puente de Piedra](https://www.zaragoza.es/sede/portal/turismo/post/puente-de-piedra) — historia, leones — consulta 2026-12-14
+- [Wikipedia – Puente de Piedra (Zaragoza)](https://en.wikipedia.org/wiki/Puente_de_Piedra_(Zaragoza)) — 1401–1440, BIC 2002 — consulta 2026-12-14
+- [CHE – Instrucciones declaración responsable](https://www.chebro.es/documents/20121/422474/Instrucciones_cumplimiento_declaracion_responsable_actuaciones_menores_conservacion.pdf/7c64dfbb-c6a0-aa12-4ff2-a31a7321b43b) — régimen autorización/declaración DPH — consulta 2026-12-14
+- [BOE – Resolución 2021 normativa navegación CHE](https://www.boe.es/boe/dias/2021/02/11/pdfs/BOE-A-2021-2031.pdf) — navegación y eventos puntuales — consulta 2026-12-14
+- [Zaragoza.es – PGOU ficha Aljafería](https://www.zaragoza.es/pgou/edih/aljaferia.pdf) — titularidad municipal, cesión a Cortes — consulta 2026-12-14
+- [El Español – Aragón abre la Aljafería en su día grande 2026](https://www.elespanol.com/aragon/20260414/aragon-abre-publico-mayor-joya-dia-grande-visitas-guiadas-gratuitas-talleres-jotas/1003744205735_0.amp.html) — visitas con reserva en web Cortes — consulta 2026-12-14
+- [Zaragoza.es – Pabellón Puente](https://www.zaragoza.es/sede/portal/turismo/post/pabellon-puente) — Mobility City — consulta 2026-12-14
+- [elDiario.es – La Expo de Zaragoza 18 años después](https://www.eldiario.es/aragon/zaragoza/expo-zaragoza-18-anos-despues-recuperacion-iconos-deterioro-parte-legado_1_13296886.html) — estado legado Expo — consulta 2026-12-14
+- [Zaragoza.es – Zona Expo (ZCB)](https://zaragoza.es/sede/portal/turismo/zcb/zona-expo) — Torre del Agua en oferta espacios — consulta 2026-12-14
+- [Zaragoza.es – CaixaForum Zaragoza (ZCB)](https://www.zaragoza.es/sede/portal/turismo/post/caixaforum?locale=en) — auditorio ~250 — consulta 2026-12-14
+- [Zaragoza.es – Ordenanza fiscal 24.33 2025 (Etopia)](https://www.zaragoza.es/contenidos/normativa/ordenanzas-fiscales/2025/ord-24-33-2025.pdf) — auditorio 237 plazas, tasas — consulta 2026-12-14
+- [Zaragoza.es – Memoria Etopia 2022](https://www.zaragoza.es/contenidos/cultura/publicaciones/MEMORIA_ETOPIA_2022_v.final.pdf) — aulas y actividad — consulta 2026-12-14
+- [Zaragoza.es – Etopia cesión de espacios](https://www.zaragoza.es/ciudad/etopia/detalle_Tramite?id=30880) — cesión según tasas — consulta 2026-12-14
+- [Zaragoza.es – IAACC Pablo Serrano (equipamiento)](https://zaragoza.es/sede/servicio/equipamiento/12240) — alquiler espacios a terceros — consulta 2026-12-14
+- [IAACC – Bases Espacio Abierto de Cultura 2026](https://iaacc.es/wp-content/uploads/2025/09/BASES-DE-LA-CONVOCATORIA-‘ESPACIO-ABIERTO-DE-CULTURA_2026-1.pdf) — cesión talleres, autorización excepcional salas — consulta 2026-12-14
+- [BOE – Estatutos Consorcio Ciudadela de Jaca (2025)](https://boe.es/boe/dias/2025/01/31/pdfs/BOE-A-2025-1778.pdf) — titularidad Defensa, capacidad del consorcio — consulta 2026-12-14
+- [Ciudadela de Jaca – Plan de actuación 2024–26](https://ciudadeladejaca.es/wp-content/uploads/pdf/transparencia/2024-26-plan-actuacion.pdf) — alquiler de espacios como ingreso — consulta 2026-12-14
+- [Ciudadela de Jaca – Extracto normas guías 2025](https://ciudadeladejaca.es/wp-content/uploads/pdf/extracto-normas-guias-2025.pdf) — grupos máx. 55 — consulta 2026-12-14
